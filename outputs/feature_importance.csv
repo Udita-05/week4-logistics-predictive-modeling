@@ -1,0 +1,15 @@
+Feature,Importance
+num__distance_km,0.7537934313806266
+cat__transport_mode_Air,0.11671029157816541
+num__transport_cost,0.05670684746187573
+num__shipment_volume,0.0261911612726841
+cat__warehouse_Warehouse D,0.010121468042687277
+cat__transport_mode_Rail,0.009994103897970534
+cat__warehouse_Warehouse A,0.008539431386082609
+cat__destination_region_West,0.0032530191239956495
+cat__destination_region_South,0.0028906518726894577
+cat__transport_mode_Road,0.002720906053845791
+cat__destination_region_North,0.002712986501114582
+cat__destination_region_East,0.0021778036173972014
+cat__warehouse_Warehouse B,0.002145789887539686
+cat__warehouse_Warehouse C,0.0020421079233253307

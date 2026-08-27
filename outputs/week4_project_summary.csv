@@ -1,0 +1,12 @@
+Metric,Value
+Total Shipments,1500.0
+Training Records,1200.0
+Testing Records,300.0
+Linear Regression MAE,0.42845789590197275
+Random Forest MAE,0.42566536249861264
+Linear Regression RMSE,0.5441024042159593
+Random Forest RMSE,0.5352779146563226
+Linear Regression R2,0.8569183950516794
+Random Forest R2,0.8615218786671784
+Average Cross Validation MAE,0.4240029270896697
+High Risk Shipments,349.0

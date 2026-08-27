@@ -1,0 +1,1501 @@
+shipment_id,warehouse,destination_region,transport_mode,distance_km,shipment_volume,transport_cost,delivery_time_days,delivery_status
+1,Warehouse C,East,Road,932,63,2095.29,3.12,On Time
+2,Warehouse D,South,Road,362,38,566.41,1.4,On Time
+3,Warehouse A,South,Road,889,476,2633.56,3.42,On Time
+4,Warehouse C,East,Road,424,362,1466.26,1.85,On Time
+5,Warehouse C,East,Road,500,173,1009.7,2.99,On Time
+6,Warehouse D,East,Road,644,279,1761.45,1.97,On Time
+7,Warehouse A,West,Road,1283,343,3171.91,4.56,On Time
+8,Warehouse A,South,Road,549,44,1007.5,1.87,On Time
+9,Warehouse C,West,Rail,513,295,876.38,2.81,On Time
+10,Warehouse B,West,Rail,162,357,331.7,2.46,On Time
+11,Warehouse C,East,Rail,1085,282,1688.75,3.67,On Time
+12,Warehouse C,East,Rail,2428,460,3856.18,5.64,Delayed
+13,Warehouse C,North,Air,1974,217,8302.37,2.76,On Time
+14,Warehouse C,North,Road,189,247,377.28,2.06,On Time
+15,Warehouse D,West,Road,1474,423,3410.35,4.45,On Time
+16,Warehouse A,South,Road,566,102,1180.68,2.69,On Time
+17,Warehouse D,East,Rail,1997,182,3182.01,4.32,On Time
+18,Warehouse D,East,Air,2215,88,9228.69,3.96,On Time
+19,Warehouse D,West,Road,937,119,2261.56,2.43,On Time
+20,Warehouse C,North,Air,1391,226,5944.25,1.72,On Time
+21,Warehouse B,South,Road,99,444,899.39,0.59,On Time
+22,Warehouse A,North,Air,68,367,583.74,1.33,On Time
+23,Warehouse B,North,Road,775,115,1829.73,2.84,On Time
+24,Warehouse D,North,Road,2294,56,4824.72,6.1,Delayed
+25,Warehouse D,North,Road,1523,190,3243.09,4.35,On Time
+26,Warehouse B,East,Road,501,73,1185.36,2.55,On Time
+27,Warehouse B,East,Road,2386,255,4775.77,6.04,Delayed
+28,Warehouse B,North,Road,1214,253,2607.23,4.38,On Time
+29,Warehouse D,South,Rail,1157,431,2242.16,4.51,On Time
+30,Warehouse D,West,Road,2488,329,5597.31,6.48,Delayed
+31,Warehouse A,South,Road,264,96,569.04,1.9,On Time
+32,Warehouse A,South,Rail,1599,226,2667.44,5.25,Delayed
+33,Warehouse D,South,Rail,2312,499,3770.37,5.16,Delayed
+34,Warehouse B,North,Road,177,16,251.94,1.2,On Time
+35,Warehouse B,East,Road,1895,287,4174.79,4.74,On Time
+36,Warehouse A,South,Road,809,346,2023.15,3.04,On Time
+37,Warehouse D,North,Road,1865,219,3762.56,4.78,On Time
+38,Warehouse A,South,Rail,2435,178,3901.17,7.18,Delayed
+39,Warehouse A,South,Road,410,339,1186.49,1.98,On Time
+40,Warehouse C,North,Road,618,147,1248.41,3.2,On Time
+41,Warehouse C,East,Rail,1465,450,2118.66,4.2,On Time
+42,Warehouse C,East,Road,2315,400,4571.01,4.92,On Time
+43,Warehouse B,West,Road,1647,390,4054.37,4.44,On Time
+44,Warehouse D,North,Road,1742,315,4154.9,5.07,Delayed
+45,Warehouse D,West,Air,251,239,1899.76,1.05,On Time
+46,Warehouse D,West,Road,2114,484,4916.74,5.43,Delayed
+47,Warehouse D,West,Rail,2419,317,3623.1,6.19,Delayed
+48,Warehouse C,East,Road,567,170,1262.07,1.92,On Time
+49,Warehouse B,North,Road,1398,10,2706.86,3.67,On Time
+50,Warehouse B,West,Rail,1485,245,2603.95,3.35,On Time
+51,Warehouse C,North,Air,1391,446,6672.37,2.88,On Time
+52,Warehouse B,North,Rail,730,197,1313.52,3.6,On Time
+53,Warehouse C,East,Rail,2038,427,3169.7,5.6,Delayed
+54,Warehouse D,West,Air,1541,13,6526.71,1.72,On Time
+55,Warehouse C,West,Road,474,410,1086.82,1.45,On Time
+56,Warehouse D,North,Road,2018,141,3942.37,4.38,On Time
+57,Warehouse D,South,Rail,1762,436,2997.73,4.05,On Time
+58,Warehouse A,East,Road,2484,227,5746.15,7.34,Delayed
+59,Warehouse C,East,Rail,827,269,1370.52,3.87,On Time
+60,Warehouse A,East,Air,2195,10,8594.41,3.41,On Time
+61,Warehouse C,East,Road,1876,80,4122.17,5.2,Delayed
+62,Warehouse C,West,Road,257,487,1325.42,1.47,On Time
+63,Warehouse A,West,Rail,1587,187,2731.35,5.02,Delayed
+64,Warehouse A,South,Road,1709,466,3794.41,4.45,On Time
+65,Warehouse C,East,Rail,2263,198,3669.12,5.96,Delayed
+66,Warehouse B,East,Road,71,300,204.89,1.12,On Time
+67,Warehouse D,North,Rail,203,17,229.16,2.52,On Time
+68,Warehouse A,West,Road,2012,262,4520.2,5.41,Delayed
+69,Warehouse D,East,Rail,268,417,838.7,1.82,On Time
+70,Warehouse B,South,Road,718,476,2415.15,3.64,On Time
+71,Warehouse B,South,Road,1568,301,3130.83,4.62,On Time
+72,Warehouse B,West,Road,2327,443,5353.75,5.89,Delayed
+73,Warehouse A,South,Rail,2117,253,3516.71,6.04,Delayed
+74,Warehouse B,South,Air,999,132,4340.82,1.44,On Time
+75,Warehouse A,West,Road,2245,308,4666.42,6.64,Delayed
+76,Warehouse B,East,Road,452,292,1593.88,2.23,On Time
+77,Warehouse D,East,Road,645,41,1189.42,2.59,On Time
+78,Warehouse D,South,Rail,2464,343,3586.52,4.82,On Time
+79,Warehouse C,South,Rail,1487,386,2230.27,4.2,On Time
+80,Warehouse D,East,Road,1207,155,2596.83,3.42,On Time
+81,Warehouse C,West,Road,1792,165,3877.27,5.4,Delayed
+82,Warehouse D,South,Road,1356,422,3027.72,4.05,On Time
+83,Warehouse A,North,Road,122,25,100.0,1.65,On Time
+84,Warehouse D,West,Road,530,364,1432.38,2.22,On Time
+85,Warehouse C,South,Air,609,56,2337.25,2.2,On Time
+86,Warehouse C,South,Road,794,260,1987.19,2.79,On Time
+87,Warehouse B,North,Rail,1516,196,2408.71,4.38,On Time
+88,Warehouse A,North,Road,149,40,413.97,0.95,On Time
+89,Warehouse D,East,Road,1132,269,2723.83,3.12,On Time
+90,Warehouse B,West,Rail,2355,430,4144.75,4.95,On Time
+91,Warehouse D,West,Rail,462,26,778.72,2.45,On Time
+92,Warehouse D,East,Air,1138,48,4867.99,2.36,On Time
+93,Warehouse B,West,Road,1227,313,2819.85,2.79,On Time
+94,Warehouse B,West,Road,2058,439,5010.5,6.13,Delayed
+95,Warehouse B,West,Rail,2363,483,3675.61,5.67,Delayed
+96,Warehouse B,West,Road,870,441,2504.36,3.13,On Time
+97,Warehouse B,West,Road,711,48,1151.16,2.57,On Time
+98,Warehouse D,North,Road,609,498,2006.56,1.36,On Time
+99,Warehouse B,West,Road,1321,141,2609.65,3.65,On Time
+100,Warehouse A,North,Air,1863,39,7783.51,4.32,On Time
+101,Warehouse C,West,Road,659,167,1787.47,2.07,On Time
+102,Warehouse B,East,Road,74,287,461.84,0.75,On Time
+103,Warehouse B,South,Road,2078,212,4986.39,5.63,Delayed
+104,Warehouse D,North,Road,333,75,707.03,1.62,On Time
+105,Warehouse B,West,Road,1522,117,2816.5,4.28,On Time
+106,Warehouse B,East,Road,350,277,920.72,2.11,On Time
+107,Warehouse B,South,Road,1141,231,2367.46,4.0,On Time
+108,Warehouse D,North,Rail,1080,301,1907.9,3.17,On Time
+109,Warehouse B,South,Road,866,27,1463.66,3.23,On Time
+110,Warehouse C,East,Road,132,99,277.7,2.08,On Time
+111,Warehouse D,North,Air,1970,190,8433.64,2.29,On Time
+112,Warehouse C,South,Rail,2143,264,3298.86,4.24,On Time
+113,Warehouse D,West,Road,667,464,2026.84,2.67,On Time
+114,Warehouse B,North,Road,2359,262,5142.5,7.37,Delayed
+115,Warehouse C,South,Road,225,266,756.37,1.75,On Time
+116,Warehouse D,East,Rail,1239,392,1725.66,3.81,On Time
+117,Warehouse A,East,Air,891,451,4592.29,2.04,On Time
+118,Warehouse B,North,Rail,419,355,1058.79,3.64,On Time
+119,Warehouse D,South,Road,1868,96,3845.77,4.7,On Time
+120,Warehouse A,North,Rail,2151,99,3208.27,5.62,Delayed
+121,Warehouse D,North,Road,739,246,1700.3,2.93,On Time
+122,Warehouse A,South,Road,1829,399,4505.08,5.02,Delayed
+123,Warehouse B,South,Road,1414,79,2307.42,3.59,On Time
+124,Warehouse C,West,Air,1482,53,6095.86,2.99,On Time
+125,Warehouse A,South,Road,416,209,1482.72,2.14,On Time
+126,Warehouse D,East,Rail,693,161,1505.62,2.38,On Time
+127,Warehouse B,North,Road,2476,95,5036.54,7.4,Delayed
+128,Warehouse A,North,Road,122,28,100.0,1.75,On Time
+129,Warehouse D,East,Road,1321,110,3148.62,3.89,On Time
+130,Warehouse D,South,Road,909,411,2421.53,2.83,On Time
+131,Warehouse D,East,Rail,92,104,193.06,1.5,On Time
+132,Warehouse A,East,Road,2474,263,5119.29,6.89,Delayed
+133,Warehouse A,West,Rail,1114,366,1613.13,4.27,On Time
+134,Warehouse A,East,Rail,2267,39,3353.77,5.56,Delayed
+135,Warehouse C,North,Air,2309,258,10048.47,3.68,On Time
+136,Warehouse A,East,Road,1566,435,3834.89,4.47,On Time
+137,Warehouse A,North,Road,2136,42,4143.99,5.32,Delayed
+138,Warehouse A,North,Road,418,467,1270.25,1.83,On Time
+139,Warehouse C,North,Air,200,238,1036.94,1.26,On Time
+140,Warehouse A,South,Air,1184,21,4648.36,2.32,On Time
+141,Warehouse D,West,Road,1553,127,3045.04,4.86,On Time
+142,Warehouse A,North,Rail,1509,359,2044.27,4.7,On Time
+143,Warehouse D,North,Road,1120,164,2648.84,2.85,On Time
+144,Warehouse D,South,Rail,1073,432,1604.43,3.53,On Time
+145,Warehouse D,North,Road,1648,402,4144.98,3.65,On Time
+146,Warehouse C,East,Rail,2090,255,3279.52,5.27,Delayed
+147,Warehouse C,East,Road,1439,414,3572.59,4.34,On Time
+148,Warehouse C,West,Rail,118,341,922.53,2.38,On Time
+149,Warehouse A,North,Rail,2396,256,3288.95,6.74,Delayed
+150,Warehouse D,South,Rail,993,38,1646.64,4.63,On Time
+151,Warehouse C,East,Road,851,170,1882.59,3.34,On Time
+152,Warehouse C,South,Road,2393,244,5794.77,6.68,Delayed
+153,Warehouse A,South,Road,2300,199,4803.3,7.47,Delayed
+154,Warehouse C,East,Road,110,126,273.42,1.02,On Time
+155,Warehouse A,South,Road,995,280,2516.38,3.66,On Time
+156,Warehouse B,East,Air,1387,267,6163.27,2.3,On Time
+157,Warehouse C,South,Road,1234,189,2561.88,4.19,On Time
+158,Warehouse B,East,Road,380,496,1261.43,2.3,On Time
+159,Warehouse A,North,Road,1601,382,4139.55,4.39,On Time
+160,Warehouse D,West,Road,387,181,754.63,1.78,On Time
+161,Warehouse C,East,Rail,1679,447,2853.37,5.21,Delayed
+162,Warehouse A,East,Road,1377,283,3442.55,3.7,On Time
+163,Warehouse D,West,Air,1576,268,7250.12,1.95,On Time
+164,Warehouse D,East,Road,1723,144,3511.59,3.97,On Time
+165,Warehouse B,East,Air,1411,180,6042.45,2.73,On Time
+166,Warehouse A,South,Air,1623,219,6939.45,3.62,On Time
+167,Warehouse D,West,Road,324,245,631.75,0.64,On Time
+168,Warehouse C,North,Air,1237,431,6159.88,2.32,On Time
+169,Warehouse C,East,Road,2416,430,5486.63,5.67,Delayed
+170,Warehouse B,West,Rail,2484,195,4032.75,6.52,Delayed
+171,Warehouse D,South,Road,2043,426,4519.2,4.97,On Time
+172,Warehouse A,North,Air,919,373,4880.67,2.29,On Time
+173,Warehouse C,West,Air,1064,452,5675.81,2.08,On Time
+174,Warehouse D,North,Rail,1961,104,2861.17,5.38,Delayed
+175,Warehouse D,North,Rail,652,387,757.08,3.83,On Time
+176,Warehouse B,North,Road,1849,20,3599.86,4.53,On Time
+177,Warehouse C,East,Road,740,77,2041.97,2.3,On Time
+178,Warehouse C,East,Road,543,388,1742.26,2.55,On Time
+179,Warehouse A,South,Road,539,219,1579.85,2.27,On Time
+180,Warehouse C,South,Rail,439,205,797.31,3.24,On Time
+181,Warehouse A,West,Road,344,378,1199.14,2.84,On Time
+182,Warehouse C,South,Air,1442,107,5568.66,2.23,On Time
+183,Warehouse B,North,Rail,1767,102,2774.48,4.54,On Time
+184,Warehouse C,North,Rail,698,481,1728.12,3.04,On Time
+185,Warehouse A,East,Road,1923,31,3654.78,5.5,Delayed
+186,Warehouse A,North,Air,617,459,3570.79,2.04,On Time
+187,Warehouse B,West,Air,494,181,2350.06,0.5,On Time
+188,Warehouse C,North,Road,412,392,1517.04,1.64,On Time
+189,Warehouse C,North,Rail,2220,143,3114.91,5.31,Delayed
+190,Warehouse B,West,Rail,1261,435,2433.24,3.74,On Time
+191,Warehouse C,South,Road,791,34,1650.83,1.45,On Time
+192,Warehouse C,South,Road,2091,194,3835.64,4.54,On Time
+193,Warehouse A,West,Road,729,94,1709.68,2.41,On Time
+194,Warehouse C,East,Road,1692,64,3729.09,4.63,On Time
+195,Warehouse C,North,Road,1622,260,3345.98,4.33,On Time
+196,Warehouse B,West,Road,1408,153,3147.68,3.9,On Time
+197,Warehouse B,North,Road,2189,360,5375.49,6.18,Delayed
+198,Warehouse D,East,Road,112,407,862.52,1.62,On Time
+199,Warehouse A,North,Air,1212,176,5573.41,2.62,On Time
+200,Warehouse C,West,Road,1278,421,3076.96,3.92,On Time
+201,Warehouse C,North,Air,305,233,1798.01,0.81,On Time
+202,Warehouse D,South,Road,184,229,660.34,1.0,On Time
+203,Warehouse C,East,Road,924,188,2033.22,2.29,On Time
+204,Warehouse A,East,Road,871,128,1897.07,3.22,On Time
+205,Warehouse D,East,Road,2185,442,4625.33,5.76,Delayed
+206,Warehouse A,West,Road,872,274,2072.28,4.02,On Time
+207,Warehouse D,East,Rail,1023,451,2217.65,3.25,On Time
+208,Warehouse D,South,Road,1827,438,4070.08,4.9,On Time
+209,Warehouse B,West,Rail,170,159,130.47,1.03,On Time
+210,Warehouse A,South,Rail,1687,425,2802.1,4.78,On Time
+211,Warehouse C,North,Road,1414,462,3548.8,3.9,On Time
+212,Warehouse C,North,Road,1057,224,2544.37,4.16,On Time
+213,Warehouse A,North,Rail,974,206,1541.17,4.09,On Time
+214,Warehouse C,North,Road,694,51,1482.47,2.94,On Time
+215,Warehouse C,South,Road,2082,62,4169.28,5.69,Delayed
+216,Warehouse A,West,Air,2118,489,9375.55,3.58,On Time
+217,Warehouse D,West,Road,291,452,1242.15,2.35,On Time
+218,Warehouse A,East,Rail,2400,339,3880.15,4.94,On Time
+219,Warehouse D,South,Air,1669,260,7454.76,2.53,On Time
+220,Warehouse C,North,Road,852,304,1723.94,3.57,On Time
+221,Warehouse C,South,Road,1013,387,2669.48,2.38,On Time
+222,Warehouse C,East,Road,118,280,432.81,1.95,On Time
+223,Warehouse B,East,Road,1202,464,3448.04,3.42,On Time
+224,Warehouse D,South,Road,245,422,1204.57,1.54,On Time
+225,Warehouse B,South,Rail,2237,132,3487.87,5.25,Delayed
+226,Warehouse B,South,Road,2380,376,5329.29,6.64,Delayed
+227,Warehouse A,West,Road,2409,396,5395.49,6.27,Delayed
+228,Warehouse B,North,Air,795,348,4423.96,2.31,On Time
+229,Warehouse A,South,Rail,1738,275,2951.39,5.29,Delayed
+230,Warehouse A,South,Rail,326,357,842.86,2.5,On Time
+231,Warehouse B,South,Road,110,38,227.08,1.87,On Time
+232,Warehouse D,East,Rail,1963,472,2793.41,4.49,On Time
+233,Warehouse D,East,Road,2149,44,4445.14,5.33,Delayed
+234,Warehouse D,West,Road,2250,15,4490.97,5.35,Delayed
+235,Warehouse D,North,Road,1822,405,4389.99,5.09,Delayed
+236,Warehouse D,West,Air,1384,120,6050.45,2.41,On Time
+237,Warehouse B,North,Road,1887,303,4536.73,5.16,Delayed
+238,Warehouse B,East,Road,616,86,1445.25,2.29,On Time
+239,Warehouse C,East,Road,1621,358,3517.41,3.91,On Time
+240,Warehouse D,East,Road,671,156,1038.67,2.41,On Time
+241,Warehouse B,West,Rail,2075,76,2774.83,5.08,Delayed
+242,Warehouse C,South,Rail,1250,401,2484.37,3.08,On Time
+243,Warehouse D,South,Rail,363,17,981.07,1.69,On Time
+244,Warehouse A,East,Road,2194,131,4525.02,6.8,Delayed
+245,Warehouse C,South,Road,1286,349,2730.26,3.54,On Time
+246,Warehouse B,South,Road,186,184,485.9,2.31,On Time
+247,Warehouse A,West,Road,1079,397,3037.95,3.58,On Time
+248,Warehouse A,North,Road,2206,188,4546.25,6.63,Delayed
+249,Warehouse A,East,Rail,711,94,1236.68,4.08,On Time
+250,Warehouse C,East,Road,2358,460,5448.14,5.6,Delayed
+251,Warehouse B,West,Road,136,54,530.5,0.68,On Time
+252,Warehouse A,West,Road,2173,145,5018.0,4.99,On Time
+253,Warehouse D,South,Road,1358,352,3391.45,3.31,On Time
+254,Warehouse A,East,Road,1750,25,3574.23,6.04,Delayed
+255,Warehouse A,North,Air,544,342,3513.09,1.6,On Time
+256,Warehouse C,West,Rail,1697,204,2667.19,4.78,On Time
+257,Warehouse C,North,Air,1992,18,7814.76,3.77,On Time
+258,Warehouse B,North,Road,1118,325,2895.37,3.69,On Time
+259,Warehouse D,East,Road,1474,343,3574.36,3.99,On Time
+260,Warehouse C,East,Road,646,342,1728.02,2.9,On Time
+261,Warehouse A,West,Road,499,336,1372.6,2.74,On Time
+262,Warehouse B,East,Rail,534,24,697.04,2.97,On Time
+263,Warehouse A,East,Road,695,336,1761.03,2.63,On Time
+264,Warehouse A,East,Road,1679,111,3458.06,5.0,On Time
+265,Warehouse C,North,Road,711,235,1563.8,3.27,On Time
+266,Warehouse B,West,Road,807,434,2361.54,3.91,On Time
+267,Warehouse D,South,Rail,338,287,838.0,2.47,On Time
+268,Warehouse D,North,Road,770,417,2251.8,2.92,On Time
+269,Warehouse C,East,Road,687,122,1541.41,2.81,On Time
+270,Warehouse C,North,Road,2332,494,5360.58,5.92,Delayed
+271,Warehouse B,East,Road,548,437,2112.0,2.75,On Time
+272,Warehouse D,East,Rail,683,10,983.05,3.45,On Time
+273,Warehouse D,North,Air,1723,275,7895.44,2.07,On Time
+274,Warehouse D,West,Air,2080,217,8613.4,2.19,On Time
+275,Warehouse A,East,Rail,164,119,495.89,2.39,On Time
+276,Warehouse D,West,Road,723,209,1575.82,2.55,On Time
+277,Warehouse A,South,Rail,1786,449,2810.36,5.58,Delayed
+278,Warehouse B,East,Road,1307,378,3078.02,3.52,On Time
+279,Warehouse A,West,Road,2303,482,5210.35,4.96,On Time
+280,Warehouse B,West,Rail,2344,315,3479.2,5.55,Delayed
+281,Warehouse D,South,Road,196,21,727.82,1.3,On Time
+282,Warehouse D,West,Air,2215,354,9756.35,2.48,On Time
+283,Warehouse B,West,Road,461,474,1689.26,1.94,On Time
+284,Warehouse C,South,Rail,1737,197,2514.51,5.21,Delayed
+285,Warehouse B,East,Rail,2460,163,3821.23,6.02,Delayed
+286,Warehouse C,West,Air,1582,377,7359.26,2.83,On Time
+287,Warehouse A,West,Rail,186,343,526.17,2.51,On Time
+288,Warehouse A,West,Rail,68,434,133.13,2.13,On Time
+289,Warehouse A,North,Road,2292,429,5281.57,6.0,Delayed
+290,Warehouse D,South,Road,2427,386,5576.92,6.1,Delayed
+291,Warehouse A,North,Road,2009,288,4205.29,4.87,On Time
+292,Warehouse C,South,Rail,2272,180,3286.95,6.42,Delayed
+293,Warehouse A,East,Road,1051,143,2450.79,3.99,On Time
+294,Warehouse B,East,Rail,498,462,766.47,2.7,On Time
+295,Warehouse B,West,Road,1998,436,4487.79,5.8,Delayed
+296,Warehouse D,South,Road,995,34,2135.23,3.6,On Time
+297,Warehouse B,East,Rail,1427,27,2301.05,4.23,On Time
+298,Warehouse C,South,Road,1572,199,3988.94,4.34,On Time
+299,Warehouse A,East,Road,190,150,1094.66,2.73,On Time
+300,Warehouse D,North,Road,1970,52,4053.94,6.0,Delayed
+301,Warehouse A,East,Air,142,343,1304.44,1.37,On Time
+302,Warehouse A,North,Rail,288,293,926.98,2.26,On Time
+303,Warehouse C,East,Road,254,155,604.6,1.57,On Time
+304,Warehouse B,West,Road,1506,324,3307.48,4.93,On Time
+305,Warehouse B,North,Road,294,453,1191.18,1.47,On Time
+306,Warehouse A,East,Rail,881,328,1453.73,3.65,On Time
+307,Warehouse D,West,Rail,344,450,1034.76,2.48,On Time
+308,Warehouse B,North,Road,905,101,1810.9,2.75,On Time
+309,Warehouse D,West,Road,2114,188,4531.28,5.78,Delayed
+310,Warehouse B,South,Road,120,65,736.24,1.99,On Time
+311,Warehouse D,South,Rail,1342,164,2073.34,4.87,On Time
+312,Warehouse C,North,Rail,1398,169,2505.39,4.64,On Time
+313,Warehouse D,East,Road,354,120,1188.51,1.23,On Time
+314,Warehouse C,North,Road,1080,146,2527.01,3.73,On Time
+315,Warehouse C,West,Road,1387,241,3046.96,4.57,On Time
+316,Warehouse D,East,Air,866,489,4946.63,2.08,On Time
+317,Warehouse C,South,Road,1176,477,3005.01,3.26,On Time
+318,Warehouse A,East,Rail,870,229,1446.5,3.29,On Time
+319,Warehouse C,South,Rail,242,490,911.35,1.9,On Time
+320,Warehouse B,East,Road,1826,77,3766.16,5.85,Delayed
+321,Warehouse D,East,Road,578,311,1442.43,2.47,On Time
+322,Warehouse A,East,Road,2268,258,4541.23,5.73,Delayed
+323,Warehouse D,West,Rail,300,491,1150.78,2.33,On Time
+324,Warehouse B,West,Rail,1838,332,3047.79,4.97,On Time
+325,Warehouse B,North,Rail,2076,419,2895.25,4.91,On Time
+326,Warehouse B,North,Road,1453,401,3320.8,4.32,On Time
+327,Warehouse C,South,Road,1217,15,2501.27,3.83,On Time
+328,Warehouse C,West,Air,2122,473,9781.14,4.22,On Time
+329,Warehouse D,South,Rail,1146,289,1513.79,3.24,On Time
+330,Warehouse D,North,Road,1897,441,4433.19,3.94,On Time
+331,Warehouse A,South,Air,554,496,3590.91,1.29,On Time
+332,Warehouse A,North,Rail,1671,103,2354.52,4.52,On Time
+333,Warehouse D,West,Road,2433,438,5586.96,5.65,Delayed
+334,Warehouse C,East,Rail,1437,278,2167.91,3.79,On Time
+335,Warehouse B,West,Rail,1272,206,2214.1,4.57,On Time
+336,Warehouse D,South,Rail,767,34,907.98,2.42,On Time
+337,Warehouse A,South,Road,388,157,725.98,2.39,On Time
+338,Warehouse C,West,Road,708,127,1613.73,3.72,On Time
+339,Warehouse D,West,Air,1011,347,4553.12,2.0,On Time
+340,Warehouse D,North,Road,478,376,993.72,2.18,On Time
+341,Warehouse C,South,Road,948,347,2687.43,4.12,On Time
+342,Warehouse D,South,Road,188,75,242.44,2.0,On Time
+343,Warehouse C,West,Road,591,467,1549.09,2.76,On Time
+344,Warehouse B,East,Rail,2154,310,3122.66,5.36,Delayed
+345,Warehouse C,South,Air,1305,379,5953.34,2.34,On Time
+346,Warehouse C,East,Road,433,184,1106.47,2.13,On Time
+347,Warehouse C,West,Road,243,328,704.63,1.59,On Time
+348,Warehouse D,West,Road,2282,85,4816.05,5.67,Delayed
+349,Warehouse D,North,Air,1945,470,9116.56,2.94,On Time
+350,Warehouse C,South,Rail,2389,123,3148.85,5.15,Delayed
+351,Warehouse D,East,Road,781,120,1587.48,3.38,On Time
+352,Warehouse A,North,Rail,2213,258,3225.44,6.01,Delayed
+353,Warehouse A,South,Air,734,448,4014.75,1.88,On Time
+354,Warehouse D,North,Rail,131,212,666.07,2.11,On Time
+355,Warehouse D,West,Air,2430,156,10395.08,3.77,On Time
+356,Warehouse C,South,Road,2432,44,5554.72,5.43,Delayed
+357,Warehouse B,North,Rail,581,496,742.06,3.04,On Time
+358,Warehouse D,North,Road,2033,318,4311.93,4.47,On Time
+359,Warehouse A,East,Rail,270,35,866.5,4.14,On Time
+360,Warehouse C,North,Rail,684,247,754.42,3.22,On Time
+361,Warehouse D,South,Rail,1819,23,3017.42,4.01,On Time
+362,Warehouse A,South,Rail,2420,383,3807.84,7.92,Delayed
+363,Warehouse A,East,Road,1924,54,3975.03,5.18,Delayed
+364,Warehouse B,South,Road,52,437,439.55,1.4,On Time
+365,Warehouse C,West,Air,1767,225,7517.71,2.79,On Time
+366,Warehouse C,South,Air,255,242,2061.84,0.76,On Time
+367,Warehouse B,South,Road,1905,202,4101.08,5.33,Delayed
+368,Warehouse B,North,Road,89,60,156.88,0.5,On Time
+369,Warehouse C,North,Road,2156,436,5067.43,6.15,Delayed
+370,Warehouse C,South,Rail,693,384,1306.15,2.6,On Time
+371,Warehouse D,East,Rail,1580,223,2521.29,4.02,On Time
+372,Warehouse D,North,Road,1957,160,3941.56,5.29,Delayed
+373,Warehouse B,East,Road,2193,449,5040.21,5.68,Delayed
+374,Warehouse D,South,Rail,947,284,1449.53,3.18,On Time
+375,Warehouse A,South,Rail,1135,347,1485.01,3.64,On Time
+376,Warehouse D,West,Road,1329,85,2905.99,4.71,On Time
+377,Warehouse D,North,Road,2445,448,5253.56,6.16,Delayed
+378,Warehouse A,South,Road,720,229,1742.31,2.5,On Time
+379,Warehouse B,West,Road,1555,357,3877.02,4.6,On Time
+380,Warehouse A,North,Road,2414,453,5133.05,5.85,Delayed
+381,Warehouse D,South,Rail,768,196,1422.37,3.84,On Time
+382,Warehouse B,South,Air,1121,298,5154.05,2.35,On Time
+383,Warehouse D,North,Rail,2005,412,2977.37,4.4,On Time
+384,Warehouse A,North,Rail,1209,37,2235.33,4.61,On Time
+385,Warehouse A,North,Road,299,388,1179.86,2.06,On Time
+386,Warehouse D,South,Road,2411,189,4963.48,5.18,Delayed
+387,Warehouse C,South,Road,1942,262,4081.95,5.37,Delayed
+388,Warehouse C,West,Road,1903,135,4228.79,5.28,Delayed
+389,Warehouse A,East,Rail,1553,186,2207.19,5.36,Delayed
+390,Warehouse A,North,Air,1284,46,5440.13,2.66,On Time
+391,Warehouse C,South,Road,93,419,813.88,1.54,On Time
+392,Warehouse C,South,Road,632,108,1705.05,2.64,On Time
+393,Warehouse D,North,Rail,1338,107,1719.57,4.66,On Time
+394,Warehouse D,East,Road,269,136,516.23,1.38,On Time
+395,Warehouse C,North,Road,1975,492,4617.75,5.48,Delayed
+396,Warehouse D,East,Rail,2498,177,3624.68,5.95,Delayed
+397,Warehouse D,South,Rail,1040,89,1456.36,3.57,On Time
+398,Warehouse B,East,Road,1862,303,4836.36,4.95,On Time
+399,Warehouse D,West,Road,907,342,2842.81,2.87,On Time
+400,Warehouse A,South,Rail,853,135,1403.96,3.67,On Time
+401,Warehouse D,West,Road,539,352,1710.24,3.06,On Time
+402,Warehouse D,North,Road,1830,319,4079.39,4.43,On Time
+403,Warehouse C,North,Rail,1543,159,2056.74,4.02,On Time
+404,Warehouse A,North,Road,1755,25,3501.98,5.11,Delayed
+405,Warehouse D,East,Rail,2364,37,3539.38,5.4,Delayed
+406,Warehouse D,South,Road,103,428,1174.41,1.3,On Time
+407,Warehouse B,North,Air,665,453,4041.43,1.51,On Time
+408,Warehouse D,North,Road,1132,182,2159.56,3.32,On Time
+409,Warehouse D,South,Road,1898,55,3806.19,4.86,On Time
+410,Warehouse B,North,Road,1004,337,2146.28,3.86,On Time
+411,Warehouse C,West,Road,2483,245,5625.71,6.31,Delayed
+412,Warehouse D,South,Air,1679,448,7732.9,2.52,On Time
+413,Warehouse B,South,Air,699,223,3341.72,2.03,On Time
+414,Warehouse A,South,Road,2397,94,5055.01,6.83,Delayed
+415,Warehouse C,West,Road,444,291,2016.03,1.7,On Time
+416,Warehouse A,South,Rail,1409,241,2280.67,3.94,On Time
+417,Warehouse A,West,Air,2493,94,10147.43,4.82,On Time
+418,Warehouse B,South,Road,420,418,1156.74,2.59,On Time
+419,Warehouse D,East,Road,907,498,2925.66,2.7,On Time
+420,Warehouse B,North,Road,840,74,1745.59,3.09,On Time
+421,Warehouse B,East,Rail,707,143,1547.09,3.09,On Time
+422,Warehouse B,North,Road,1442,160,3400.4,4.39,On Time
+423,Warehouse B,West,Rail,433,124,614.46,2.38,On Time
+424,Warehouse C,East,Road,2159,73,4079.43,6.04,Delayed
+425,Warehouse D,South,Rail,288,352,823.34,2.33,On Time
+426,Warehouse A,North,Road,244,436,988.27,2.19,On Time
+427,Warehouse A,North,Road,2158,372,4883.84,5.47,Delayed
+428,Warehouse D,East,Road,1202,416,3290.26,3.67,On Time
+429,Warehouse A,West,Rail,2065,361,2838.6,5.14,Delayed
+430,Warehouse D,East,Road,205,167,726.65,1.06,On Time
+431,Warehouse A,West,Road,972,86,2262.9,3.59,On Time
+432,Warehouse B,West,Road,1659,155,3752.53,5.97,Delayed
+433,Warehouse A,North,Road,1024,352,2235.11,3.73,On Time
+434,Warehouse D,East,Rail,1280,472,2368.83,2.48,On Time
+435,Warehouse D,East,Rail,2485,234,4013.88,5.3,Delayed
+436,Warehouse D,West,Rail,1864,414,3109.41,5.01,Delayed
+437,Warehouse D,East,Road,887,322,2228.08,2.21,On Time
+438,Warehouse D,South,Rail,2057,112,3276.7,5.38,Delayed
+439,Warehouse C,South,Road,1413,416,3276.42,4.21,On Time
+440,Warehouse C,East,Road,2437,356,5025.54,6.67,Delayed
+441,Warehouse A,East,Road,253,310,920.85,1.83,On Time
+442,Warehouse D,West,Road,210,437,1209.26,1.1,On Time
+443,Warehouse A,South,Rail,441,475,1352.13,3.36,On Time
+444,Warehouse D,South,Rail,818,97,1374.83,3.05,On Time
+445,Warehouse D,North,Rail,1143,380,2189.16,3.52,On Time
+446,Warehouse C,West,Road,454,312,1637.33,2.99,On Time
+447,Warehouse C,North,Road,657,177,1494.66,2.92,On Time
+448,Warehouse B,South,Road,1664,444,3957.02,3.73,On Time
+449,Warehouse C,West,Road,1590,179,3770.29,4.88,On Time
+450,Warehouse B,East,Road,1887,144,3687.46,5.52,Delayed
+451,Warehouse B,West,Road,739,59,1673.78,3.47,On Time
+452,Warehouse B,East,Road,1290,441,3062.32,3.51,On Time
+453,Warehouse B,East,Road,2153,349,5104.57,5.87,Delayed
+454,Warehouse B,West,Rail,415,356,932.52,2.89,On Time
+455,Warehouse A,East,Air,1772,143,7447.4,2.69,On Time
+456,Warehouse C,North,Air,504,356,3338.22,1.93,On Time
+457,Warehouse B,South,Rail,153,146,100.0,2.31,On Time
+458,Warehouse D,East,Road,126,254,686.95,1.83,On Time
+459,Warehouse C,North,Rail,279,118,463.57,2.16,On Time
+460,Warehouse C,East,Rail,1987,322,3236.9,4.43,On Time
+461,Warehouse B,South,Road,2428,296,5782.33,6.13,Delayed
+462,Warehouse A,North,Road,1255,30,2403.69,4.23,On Time
+463,Warehouse B,South,Rail,942,99,1118.45,3.38,On Time
+464,Warehouse A,South,Road,1623,305,3501.17,3.31,On Time
+465,Warehouse D,North,Road,2124,121,4371.3,5.44,Delayed
+466,Warehouse C,North,Road,1725,310,3931.06,4.94,On Time
+467,Warehouse D,North,Road,348,86,853.63,2.04,On Time
+468,Warehouse A,West,Road,1006,186,2741.67,3.42,On Time
+469,Warehouse A,North,Road,1164,352,3262.21,3.71,On Time
+470,Warehouse D,North,Road,1524,157,3609.24,4.77,On Time
+471,Warehouse A,North,Road,414,110,1621.61,1.64,On Time
+472,Warehouse D,North,Rail,1748,255,2908.22,4.37,On Time
+473,Warehouse C,East,Road,400,126,1266.09,2.17,On Time
+474,Warehouse D,West,Road,2350,101,5052.69,6.0,Delayed
+475,Warehouse C,South,Road,1954,410,4683.23,5.29,Delayed
+476,Warehouse D,North,Air,1061,37,4435.1,1.32,On Time
+477,Warehouse A,East,Road,548,434,1647.79,3.28,On Time
+478,Warehouse D,East,Road,999,459,2374.81,3.0,On Time
+479,Warehouse A,East,Air,2044,34,8228.34,2.64,On Time
+480,Warehouse D,South,Rail,2096,67,3142.84,5.13,Delayed
+481,Warehouse D,North,Road,557,306,1591.07,2.35,On Time
+482,Warehouse B,West,Rail,1377,143,1804.47,5.3,Delayed
+483,Warehouse A,West,Road,215,340,898.53,2.23,On Time
+484,Warehouse B,East,Road,969,258,2270.5,2.6,On Time
+485,Warehouse A,South,Road,163,47,380.91,1.2,On Time
+486,Warehouse B,South,Road,1041,399,2803.23,4.11,On Time
+487,Warehouse C,South,Rail,2001,438,3415.96,4.78,On Time
+488,Warehouse D,West,Road,2304,84,4608.99,4.83,On Time
+489,Warehouse A,East,Road,1308,151,3087.78,4.72,On Time
+490,Warehouse A,North,Rail,564,331,1403.51,3.03,On Time
+491,Warehouse D,West,Rail,1281,177,2050.48,4.24,On Time
+492,Warehouse A,East,Road,758,268,2084.19,2.66,On Time
+493,Warehouse A,East,Rail,2235,382,3757.06,6.58,Delayed
+494,Warehouse B,North,Road,388,364,1047.59,2.61,On Time
+495,Warehouse A,North,Rail,117,234,661.48,2.22,On Time
+496,Warehouse C,North,Rail,1646,161,2267.88,3.8,On Time
+497,Warehouse C,South,Air,1614,28,6352.82,3.85,On Time
+498,Warehouse D,North,Road,432,155,1145.57,1.76,On Time
+499,Warehouse A,East,Road,68,457,285.49,1.35,On Time
+500,Warehouse D,North,Road,2171,250,4760.91,6.04,Delayed
+501,Warehouse C,East,Road,622,381,2060.95,3.02,On Time
+502,Warehouse A,West,Road,1349,390,2871.52,4.89,On Time
+503,Warehouse A,South,Air,2308,353,10386.75,3.72,On Time
+504,Warehouse D,West,Road,1993,246,4180.3,5.93,Delayed
+505,Warehouse C,West,Road,700,44,1517.72,2.04,On Time
+506,Warehouse A,East,Rail,1695,199,2433.61,4.73,On Time
+507,Warehouse D,West,Road,1043,10,2244.23,3.28,On Time
+508,Warehouse C,East,Rail,1388,493,2692.44,4.82,On Time
+509,Warehouse D,North,Road,950,162,2304.75,3.23,On Time
+510,Warehouse B,North,Road,1734,438,4124.0,4.83,On Time
+511,Warehouse A,East,Road,1635,442,3814.04,4.63,On Time
+512,Warehouse B,North,Road,1973,135,4131.17,5.93,Delayed
+513,Warehouse C,South,Air,1831,491,8715.49,3.32,On Time
+514,Warehouse B,West,Road,1186,354,3075.57,3.33,On Time
+515,Warehouse B,South,Road,2267,409,5285.21,5.48,Delayed
+516,Warehouse C,West,Road,1994,235,4019.86,5.02,Delayed
+517,Warehouse D,North,Road,1087,230,2513.24,2.84,On Time
+518,Warehouse B,South,Air,1788,412,8023.64,3.5,On Time
+519,Warehouse D,North,Road,337,416,1464.23,1.89,On Time
+520,Warehouse B,West,Rail,2286,220,3229.16,6.0,Delayed
+521,Warehouse D,East,Air,1640,34,6758.01,2.52,On Time
+522,Warehouse C,East,Road,1795,25,3556.95,5.01,Delayed
+523,Warehouse B,South,Air,1148,191,4599.73,1.48,On Time
+524,Warehouse C,North,Road,2374,338,5487.74,6.45,Delayed
+525,Warehouse B,North,Road,989,138,2178.68,3.1,On Time
+526,Warehouse C,South,Road,1498,51,3391.49,4.28,On Time
+527,Warehouse C,East,Rail,620,412,863.67,2.82,On Time
+528,Warehouse B,West,Air,1050,490,5352.12,2.24,On Time
+529,Warehouse B,South,Road,1255,427,3096.4,4.2,On Time
+530,Warehouse B,West,Rail,967,345,1766.35,3.18,On Time
+531,Warehouse A,East,Road,1924,245,3884.2,5.57,Delayed
+532,Warehouse D,North,Road,882,369,2453.51,2.54,On Time
+533,Warehouse A,East,Road,2290,448,5729.92,6.84,Delayed
+534,Warehouse A,South,Air,1728,411,8058.13,2.56,On Time
+535,Warehouse C,North,Rail,665,43,997.22,2.62,On Time
+536,Warehouse B,South,Road,455,354,1096.64,2.13,On Time
+537,Warehouse D,South,Road,1799,390,3989.44,4.14,On Time
+538,Warehouse C,East,Road,142,54,351.04,1.47,On Time
+539,Warehouse A,South,Road,703,143,1488.06,2.74,On Time
+540,Warehouse B,East,Road,483,30,1267.56,2.41,On Time
+541,Warehouse C,North,Air,1185,131,5200.93,2.72,On Time
+542,Warehouse B,East,Road,424,79,1639.59,2.28,On Time
+543,Warehouse C,North,Road,1116,361,2528.29,3.61,On Time
+544,Warehouse B,East,Road,256,370,1075.28,1.38,On Time
+545,Warehouse A,West,Air,829,57,3112.63,2.05,On Time
+546,Warehouse D,West,Rail,1369,48,1408.99,3.7,On Time
+547,Warehouse A,South,Road,1191,296,3006.68,4.32,On Time
+548,Warehouse D,East,Rail,581,499,1436.55,2.31,On Time
+549,Warehouse B,East,Road,2263,19,4340.85,5.5,Delayed
+550,Warehouse C,North,Road,139,39,359.76,1.74,On Time
+551,Warehouse A,South,Road,1167,253,2556.18,4.92,On Time
+552,Warehouse D,East,Road,62,283,424.95,1.04,On Time
+553,Warehouse A,South,Road,1907,453,4413.43,5.5,Delayed
+554,Warehouse D,West,Air,854,97,3434.36,2.02,On Time
+555,Warehouse A,East,Rail,994,253,1465.44,4.18,On Time
+556,Warehouse D,East,Rail,1907,390,2887.69,4.99,On Time
+557,Warehouse D,South,Road,1660,338,3932.72,4.27,On Time
+558,Warehouse B,East,Road,2009,488,4056.44,5.38,Delayed
+559,Warehouse D,South,Rail,1102,24,1509.89,3.12,On Time
+560,Warehouse B,East,Road,345,13,437.58,2.33,On Time
+561,Warehouse D,North,Road,975,200,1987.11,3.18,On Time
+562,Warehouse C,South,Road,689,177,1512.09,3.04,On Time
+563,Warehouse C,East,Rail,2437,18,3426.22,5.61,Delayed
+564,Warehouse C,West,Road,677,118,1477.4,3.07,On Time
+565,Warehouse D,East,Road,1217,146,2386.98,4.0,On Time
+566,Warehouse B,West,Rail,991,163,1730.82,3.12,On Time
+567,Warehouse B,West,Road,879,397,2127.85,3.01,On Time
+568,Warehouse D,North,Road,1820,218,3783.32,5.23,Delayed
+569,Warehouse C,South,Road,1025,281,2542.62,3.03,On Time
+570,Warehouse C,East,Road,1004,152,2316.09,3.57,On Time
+571,Warehouse B,North,Rail,1312,108,1791.88,4.22,On Time
+572,Warehouse C,East,Road,1001,386,1846.96,3.47,On Time
+573,Warehouse A,West,Road,993,317,2240.13,3.61,On Time
+574,Warehouse B,South,Air,2252,78,9243.47,3.88,On Time
+575,Warehouse C,East,Air,1254,256,5828.15,1.78,On Time
+576,Warehouse B,East,Air,2185,270,9395.18,2.97,On Time
+577,Warehouse A,West,Road,1584,285,3475.75,5.5,Delayed
+578,Warehouse B,East,Road,1146,88,2997.3,4.74,On Time
+579,Warehouse B,East,Air,228,155,1206.38,1.25,On Time
+580,Warehouse B,West,Rail,2309,120,3505.66,6.61,Delayed
+581,Warehouse B,North,Road,1878,267,3822.74,4.77,On Time
+582,Warehouse A,West,Road,1307,102,2494.46,3.95,On Time
+583,Warehouse D,North,Road,514,22,1222.83,2.76,On Time
+584,Warehouse B,South,Air,1824,269,8229.64,3.43,On Time
+585,Warehouse B,North,Road,1280,435,3115.07,4.76,On Time
+586,Warehouse C,North,Road,934,118,1582.84,3.4,On Time
+587,Warehouse B,South,Road,2463,339,5392.61,5.82,Delayed
+588,Warehouse C,North,Rail,2373,198,3567.55,5.86,Delayed
+589,Warehouse D,West,Rail,2477,104,3596.5,6.21,Delayed
+590,Warehouse A,North,Road,1382,114,2794.15,4.3,On Time
+591,Warehouse A,South,Rail,1704,17,2364.38,4.88,On Time
+592,Warehouse D,West,Air,994,76,3978.56,1.95,On Time
+593,Warehouse A,South,Road,974,200,1970.04,3.27,On Time
+594,Warehouse D,South,Road,1988,375,4727.42,5.12,Delayed
+595,Warehouse D,East,Road,543,265,1507.95,2.12,On Time
+596,Warehouse D,East,Rail,1596,18,2214.73,4.01,On Time
+597,Warehouse A,South,Road,2019,487,4641.71,6.13,Delayed
+598,Warehouse C,South,Rail,1144,126,1682.56,4.18,On Time
+599,Warehouse D,South,Rail,2461,276,3761.48,5.41,Delayed
+600,Warehouse B,East,Road,1875,108,4344.17,5.14,Delayed
+601,Warehouse A,East,Air,812,494,4646.63,1.97,On Time
+602,Warehouse D,North,Road,2373,307,5039.92,5.43,Delayed
+603,Warehouse D,North,Road,99,406,643.06,0.5,On Time
+604,Warehouse B,South,Rail,955,173,1307.08,3.43,On Time
+605,Warehouse C,West,Rail,613,385,1193.07,2.73,On Time
+606,Warehouse C,West,Road,832,150,1685.89,3.02,On Time
+607,Warehouse C,East,Air,2090,277,9171.21,3.44,On Time
+608,Warehouse D,East,Air,1881,46,6978.12,2.29,On Time
+609,Warehouse D,East,Road,633,83,1524.29,2.45,On Time
+610,Warehouse D,South,Air,1369,82,5749.84,1.64,On Time
+611,Warehouse A,West,Road,285,317,1361.19,2.11,On Time
+612,Warehouse B,North,Road,2153,208,4837.2,5.4,Delayed
+613,Warehouse D,South,Road,1992,139,4021.58,5.36,Delayed
+614,Warehouse B,North,Air,409,255,2464.57,1.51,On Time
+615,Warehouse B,North,Rail,1980,321,3050.98,5.19,Delayed
+616,Warehouse C,South,Road,159,69,100.0,1.31,On Time
+617,Warehouse A,North,Road,241,288,953.71,1.92,On Time
+618,Warehouse D,West,Rail,953,112,1290.14,4.18,On Time
+619,Warehouse C,North,Road,1166,305,2789.56,3.38,On Time
+620,Warehouse C,West,Air,911,329,4879.36,2.15,On Time
+621,Warehouse D,West,Rail,1133,496,2138.4,3.49,On Time
+622,Warehouse B,West,Road,699,350,1668.67,3.02,On Time
+623,Warehouse C,East,Air,88,160,993.1,1.42,On Time
+624,Warehouse B,North,Road,686,166,1711.64,2.6,On Time
+625,Warehouse A,South,Air,1086,215,4597.71,2.76,On Time
+626,Warehouse B,South,Rail,85,483,200.44,3.71,On Time
+627,Warehouse A,North,Rail,2198,188,3020.87,6.07,Delayed
+628,Warehouse B,East,Road,1411,206,3340.08,5.03,Delayed
+629,Warehouse C,East,Air,2033,232,8636.6,3.4,On Time
+630,Warehouse C,West,Road,215,98,597.29,1.26,On Time
+631,Warehouse A,North,Road,2480,296,5069.37,6.7,Delayed
+632,Warehouse D,North,Road,1929,443,4738.3,4.69,On Time
+633,Warehouse A,South,Road,80,285,100.0,1.46,On Time
+634,Warehouse A,North,Road,60,245,323.66,1.68,On Time
+635,Warehouse B,East,Rail,2061,192,3182.02,5.29,Delayed
+636,Warehouse B,North,Air,2193,218,9036.34,2.91,On Time
+637,Warehouse A,South,Road,2289,139,4940.03,7.53,Delayed
+638,Warehouse C,West,Rail,535,162,693.7,3.33,On Time
+639,Warehouse B,South,Road,1339,22,2404.48,4.2,On Time
+640,Warehouse D,South,Air,1497,131,6637.12,2.31,On Time
+641,Warehouse B,West,Rail,2335,368,3675.48,6.39,Delayed
+642,Warehouse B,South,Road,1993,229,4459.26,6.42,Delayed
+643,Warehouse D,South,Rail,2013,115,3187.75,5.24,Delayed
+644,Warehouse A,North,Road,1901,384,3723.18,5.46,Delayed
+645,Warehouse D,North,Road,1519,79,3315.2,4.77,On Time
+646,Warehouse A,West,Rail,1416,204,1996.14,4.65,On Time
+647,Warehouse A,North,Road,1040,195,2215.18,3.9,On Time
+648,Warehouse A,North,Road,874,108,2019.36,3.85,On Time
+649,Warehouse D,South,Road,1512,91,3069.74,3.83,On Time
+650,Warehouse A,East,Rail,2203,84,3316.83,4.75,On Time
+651,Warehouse C,North,Road,2278,383,5120.29,5.64,Delayed
+652,Warehouse D,East,Road,2281,349,5127.55,5.95,Delayed
+653,Warehouse C,North,Rail,275,201,463.44,2.87,On Time
+654,Warehouse A,North,Rail,826,334,1224.17,4.34,On Time
+655,Warehouse B,West,Road,1162,476,2852.92,3.53,On Time
+656,Warehouse A,West,Road,737,223,1782.79,3.86,On Time
+657,Warehouse C,West,Road,579,324,2103.31,2.55,On Time
+658,Warehouse C,East,Road,1021,453,3089.48,3.64,On Time
+659,Warehouse D,South,Road,985,476,2520.68,3.42,On Time
+660,Warehouse B,North,Rail,1472,391,2466.86,3.77,On Time
+661,Warehouse D,North,Rail,2203,376,3388.27,4.69,On Time
+662,Warehouse C,North,Rail,1344,327,2241.17,3.65,On Time
+663,Warehouse A,East,Road,2048,153,4390.23,6.23,Delayed
+664,Warehouse B,West,Rail,1576,393,2731.28,4.47,On Time
+665,Warehouse A,South,Road,728,225,1068.22,4.07,On Time
+666,Warehouse A,East,Air,2490,370,10976.62,3.97,On Time
+667,Warehouse B,West,Rail,89,333,357.87,1.6,On Time
+668,Warehouse D,East,Road,1155,24,2169.77,2.97,On Time
+669,Warehouse A,South,Rail,894,226,1676.16,3.83,On Time
+670,Warehouse C,West,Road,1793,448,4624.71,5.14,Delayed
+671,Warehouse A,East,Rail,2298,44,3433.45,5.44,Delayed
+672,Warehouse B,South,Road,496,192,1150.36,2.68,On Time
+673,Warehouse B,North,Road,1284,279,2717.5,4.39,On Time
+674,Warehouse B,South,Air,1400,442,5953.44,2.24,On Time
+675,Warehouse D,North,Road,276,476,1311.63,2.54,On Time
+676,Warehouse A,East,Rail,97,367,647.55,2.28,On Time
+677,Warehouse D,West,Road,1512,109,3162.03,3.52,On Time
+678,Warehouse D,West,Rail,1880,16,2881.44,3.93,On Time
+679,Warehouse B,East,Rail,236,39,100.0,3.17,On Time
+680,Warehouse B,West,Road,2442,476,5555.19,6.3,Delayed
+681,Warehouse D,West,Road,2321,314,5050.42,5.4,Delayed
+682,Warehouse A,North,Road,1982,482,4659.47,4.83,On Time
+683,Warehouse C,East,Road,898,153,2317.48,2.9,On Time
+684,Warehouse D,South,Road,2082,120,4317.79,6.35,Delayed
+685,Warehouse A,North,Rail,1302,241,1990.1,3.33,On Time
+686,Warehouse B,East,Air,1463,188,6087.83,2.31,On Time
+687,Warehouse B,North,Air,1028,81,4646.64,3.04,On Time
+688,Warehouse A,South,Rail,1662,219,2188.0,5.58,Delayed
+689,Warehouse C,South,Rail,1066,229,1583.15,3.45,On Time
+690,Warehouse B,East,Rail,2285,89,3711.48,5.82,Delayed
+691,Warehouse B,South,Road,1931,92,4117.06,5.49,Delayed
+692,Warehouse B,North,Air,319,51,1398.46,1.42,On Time
+693,Warehouse A,South,Rail,1680,282,2639.42,5.88,Delayed
+694,Warehouse D,North,Road,359,200,781.41,1.89,On Time
+695,Warehouse B,North,Road,2093,182,4441.87,6.15,Delayed
+696,Warehouse D,South,Road,1624,470,3865.53,4.34,On Time
+697,Warehouse C,East,Road,1145,16,2358.91,2.57,On Time
+698,Warehouse B,West,Air,1745,164,7013.44,2.34,On Time
+699,Warehouse B,South,Road,1495,19,3117.96,3.9,On Time
+700,Warehouse C,North,Road,2217,43,4752.66,5.61,Delayed
+701,Warehouse B,North,Air,269,45,1137.54,2.34,On Time
+702,Warehouse D,South,Road,102,418,992.77,1.39,On Time
+703,Warehouse A,East,Road,1807,15,3714.09,5.16,Delayed
+704,Warehouse D,East,Road,1524,417,3521.56,4.67,On Time
+705,Warehouse A,North,Rail,1716,411,2548.77,4.31,On Time
+706,Warehouse A,North,Air,1310,224,5570.4,2.41,On Time
+707,Warehouse D,East,Road,769,143,1825.72,2.22,On Time
+708,Warehouse D,West,Air,455,294,2540.96,1.3,On Time
+709,Warehouse D,South,Road,2344,135,5209.27,6.14,Delayed
+710,Warehouse D,North,Air,121,418,1726.72,0.97,On Time
+711,Warehouse C,North,Rail,1903,448,3309.4,5.27,Delayed
+712,Warehouse B,East,Rail,2282,346,3606.57,5.53,Delayed
+713,Warehouse A,South,Road,2103,183,4239.95,5.97,Delayed
+714,Warehouse D,East,Air,1279,161,5599.83,1.6,On Time
+715,Warehouse D,South,Rail,1617,340,2619.76,4.62,On Time
+716,Warehouse D,South,Road,436,35,639.9,1.62,On Time
+717,Warehouse C,South,Rail,1841,392,3271.89,4.37,On Time
+718,Warehouse D,North,Road,748,124,1957.57,2.51,On Time
+719,Warehouse D,West,Air,1250,391,5691.46,1.03,On Time
+720,Warehouse D,East,Road,876,491,2329.05,3.49,On Time
+721,Warehouse B,West,Rail,1872,293,2776.31,5.48,Delayed
+722,Warehouse C,East,Road,398,396,1542.46,2.26,On Time
+723,Warehouse D,South,Road,1328,84,2905.68,2.84,On Time
+724,Warehouse A,North,Road,357,175,987.6,1.96,On Time
+725,Warehouse A,West,Road,1200,198,2765.46,4.02,On Time
+726,Warehouse A,North,Road,2010,87,3828.59,5.49,Delayed
+727,Warehouse C,East,Road,2384,444,5529.34,5.22,Delayed
+728,Warehouse C,North,Road,815,99,1753.28,2.27,On Time
+729,Warehouse A,North,Road,774,185,1655.74,3.01,On Time
+730,Warehouse D,West,Road,1669,30,2999.87,3.7,On Time
+731,Warehouse C,South,Rail,432,63,674.54,3.45,On Time
+732,Warehouse A,North,Road,2485,193,5348.74,6.82,Delayed
+733,Warehouse A,South,Air,574,368,2790.38,1.44,On Time
+734,Warehouse D,East,Air,325,231,1882.12,1.55,On Time
+735,Warehouse B,North,Rail,386,324,894.96,3.28,On Time
+736,Warehouse C,West,Road,2023,337,4412.94,5.49,Delayed
+737,Warehouse D,East,Air,530,188,2684.96,1.17,On Time
+738,Warehouse A,East,Road,960,285,2314.33,3.37,On Time
+739,Warehouse A,West,Road,2046,121,4344.29,5.42,Delayed
+740,Warehouse D,North,Road,1401,233,3285.06,3.13,On Time
+741,Warehouse C,North,Rail,2083,223,3272.9,6.07,Delayed
+742,Warehouse B,East,Road,1804,68,3964.21,4.75,On Time
+743,Warehouse B,North,Road,158,336,904.58,1.73,On Time
+744,Warehouse A,South,Air,377,402,2393.74,1.16,On Time
+745,Warehouse C,West,Air,1849,118,7529.05,2.82,On Time
+746,Warehouse B,South,Road,364,394,1053.17,3.55,On Time
+747,Warehouse C,North,Road,1184,166,2654.79,3.31,On Time
+748,Warehouse C,East,Rail,830,200,1692.33,4.1,On Time
+749,Warehouse A,West,Road,1570,209,3363.89,4.73,On Time
+750,Warehouse B,North,Road,205,321,1003.9,2.15,On Time
+751,Warehouse D,North,Road,1546,205,3211.43,4.71,On Time
+752,Warehouse A,East,Air,1774,44,7254.7,3.31,On Time
+753,Warehouse B,East,Rail,936,388,2013.24,3.46,On Time
+754,Warehouse B,South,Rail,771,396,1646.96,3.29,On Time
+755,Warehouse B,West,Air,962,255,4092.8,1.99,On Time
+756,Warehouse B,West,Road,920,246,2351.67,4.17,On Time
+757,Warehouse B,East,Road,62,113,447.56,0.78,On Time
+758,Warehouse C,South,Road,547,16,1161.37,1.51,On Time
+759,Warehouse A,West,Road,1806,292,4216.88,4.36,On Time
+760,Warehouse C,East,Road,2335,10,4476.62,5.52,Delayed
+761,Warehouse D,North,Rail,1167,228,1877.62,3.95,On Time
+762,Warehouse B,West,Rail,1244,473,2492.14,4.49,On Time
+763,Warehouse A,South,Air,2054,239,9068.49,3.18,On Time
+764,Warehouse B,South,Road,1697,464,4227.01,4.78,On Time
+765,Warehouse A,South,Rail,1640,181,2256.25,4.36,On Time
+766,Warehouse C,North,Rail,1540,96,1991.88,3.96,On Time
+767,Warehouse A,West,Road,192,50,487.64,2.27,On Time
+768,Warehouse D,West,Rail,1274,132,1960.79,4.28,On Time
+769,Warehouse D,North,Road,614,340,1712.91,1.99,On Time
+770,Warehouse A,West,Road,2481,307,5221.3,7.38,Delayed
+771,Warehouse A,North,Road,1765,382,4212.24,5.61,Delayed
+772,Warehouse A,North,Road,466,426,1598.54,3.33,On Time
+773,Warehouse A,North,Road,1898,187,4148.96,5.25,Delayed
+774,Warehouse D,South,Rail,2405,72,3587.36,6.26,Delayed
+775,Warehouse B,West,Air,1767,493,8232.09,4.05,On Time
+776,Warehouse A,North,Rail,1440,174,2067.81,4.41,On Time
+777,Warehouse A,West,Rail,1117,498,2338.69,4.04,On Time
+778,Warehouse D,South,Road,1916,196,3936.66,4.36,On Time
+779,Warehouse D,North,Rail,1171,392,1914.11,3.03,On Time
+780,Warehouse C,East,Road,1338,218,3311.56,3.41,On Time
+781,Warehouse A,South,Road,1856,236,3929.24,4.91,On Time
+782,Warehouse C,East,Road,2237,441,5110.85,5.91,Delayed
+783,Warehouse D,West,Road,1554,398,3602.01,3.72,On Time
+784,Warehouse D,West,Road,1066,57,1771.69,3.25,On Time
+785,Warehouse B,South,Road,1002,233,2322.67,3.54,On Time
+786,Warehouse A,West,Road,121,12,100.0,1.61,On Time
+787,Warehouse C,East,Air,1740,381,7976.15,2.8,On Time
+788,Warehouse D,North,Road,1341,184,3234.41,3.42,On Time
+789,Warehouse D,North,Road,1394,455,2916.96,3.63,On Time
+790,Warehouse C,North,Road,2204,108,4468.27,5.3,Delayed
+791,Warehouse B,South,Rail,932,125,1542.88,3.68,On Time
+792,Warehouse D,West,Road,188,279,248.66,1.08,On Time
+793,Warehouse A,East,Road,2370,456,5758.07,5.76,Delayed
+794,Warehouse D,West,Road,1554,377,3768.47,4.4,On Time
+795,Warehouse A,West,Road,782,262,2227.8,3.48,On Time
+796,Warehouse C,West,Road,1798,326,3944.01,5.45,Delayed
+797,Warehouse A,North,Road,473,424,1471.17,2.03,On Time
+798,Warehouse C,East,Road,1641,104,3397.77,4.34,On Time
+799,Warehouse A,East,Road,439,282,1835.55,2.59,On Time
+800,Warehouse C,West,Road,391,389,1695.03,1.83,On Time
+801,Warehouse A,North,Rail,995,33,1459.09,4.22,On Time
+802,Warehouse B,North,Road,663,125,1577.1,2.97,On Time
+803,Warehouse A,East,Road,542,160,1482.73,2.92,On Time
+804,Warehouse A,North,Road,241,347,1600.39,2.81,On Time
+805,Warehouse B,North,Air,548,59,2435.18,1.93,On Time
+806,Warehouse D,North,Road,871,215,2075.99,2.82,On Time
+807,Warehouse D,South,Road,1785,344,4001.35,4.47,On Time
+808,Warehouse A,West,Rail,1306,88,1975.13,4.35,On Time
+809,Warehouse B,East,Road,2018,79,4007.74,4.9,On Time
+810,Warehouse A,East,Road,276,36,730.02,1.27,On Time
+811,Warehouse C,South,Road,1444,280,2949.85,4.42,On Time
+812,Warehouse C,West,Air,2236,59,9026.37,4.0,On Time
+813,Warehouse A,East,Road,866,301,2367.16,3.17,On Time
+814,Warehouse D,North,Rail,1523,256,2480.48,4.94,On Time
+815,Warehouse D,East,Air,1136,273,5110.84,1.77,On Time
+816,Warehouse A,North,Road,153,88,379.99,0.93,On Time
+817,Warehouse A,South,Road,1924,396,4700.83,5.91,Delayed
+818,Warehouse C,North,Road,920,199,1835.9,2.9,On Time
+819,Warehouse D,East,Road,717,56,1216.85,2.94,On Time
+820,Warehouse A,East,Road,2092,470,4656.59,5.15,Delayed
+821,Warehouse C,East,Air,322,370,2210.33,1.46,On Time
+822,Warehouse D,South,Rail,1079,363,1534.42,3.06,On Time
+823,Warehouse B,South,Rail,2281,481,3912.65,5.81,Delayed
+824,Warehouse C,West,Road,1101,497,2716.43,3.89,On Time
+825,Warehouse D,East,Rail,1623,361,2689.29,4.56,On Time
+826,Warehouse D,North,Air,342,198,1718.23,1.01,On Time
+827,Warehouse C,South,Rail,2274,425,3592.23,4.91,On Time
+828,Warehouse B,East,Road,2155,265,4306.66,6.08,Delayed
+829,Warehouse C,East,Rail,1342,231,2360.13,4.68,On Time
+830,Warehouse D,South,Road,357,381,1045.13,1.19,On Time
+831,Warehouse A,West,Road,1026,250,2160.45,3.2,On Time
+832,Warehouse A,South,Road,1301,278,3613.75,4.74,On Time
+833,Warehouse C,South,Rail,1320,10,1996.58,4.03,On Time
+834,Warehouse D,North,Rail,1567,43,2477.4,3.78,On Time
+835,Warehouse A,North,Road,2180,455,5157.22,6.1,Delayed
+836,Warehouse D,West,Road,1259,88,2536.88,3.2,On Time
+837,Warehouse C,East,Road,2349,245,4738.79,6.08,Delayed
+838,Warehouse A,South,Road,1428,343,3295.79,4.25,On Time
+839,Warehouse D,West,Road,1823,386,3980.46,4.48,On Time
+840,Warehouse A,North,Road,1769,358,3845.47,5.69,Delayed
+841,Warehouse C,South,Rail,2092,107,2640.0,4.08,On Time
+842,Warehouse D,East,Road,845,91,1855.12,2.97,On Time
+843,Warehouse A,North,Road,946,464,2981.35,3.96,On Time
+844,Warehouse C,North,Road,2011,486,4890.53,5.01,Delayed
+845,Warehouse A,North,Air,259,424,2069.55,1.96,On Time
+846,Warehouse A,West,Rail,1017,201,1614.66,3.49,On Time
+847,Warehouse B,East,Rail,521,262,229.46,2.67,On Time
+848,Warehouse B,South,Road,2467,418,5455.04,5.95,Delayed
+849,Warehouse C,West,Road,972,47,1657.83,3.72,On Time
+850,Warehouse B,West,Road,186,23,440.1,0.9,On Time
+851,Warehouse C,West,Rail,416,401,918.41,3.56,On Time
+852,Warehouse B,North,Air,233,356,1604.67,1.11,On Time
+853,Warehouse A,East,Rail,1448,319,2374.17,4.94,On Time
+854,Warehouse C,West,Air,586,395,3357.32,1.82,On Time
+855,Warehouse C,South,Rail,1652,218,2910.46,4.72,On Time
+856,Warehouse A,East,Road,1323,366,3366.6,3.95,On Time
+857,Warehouse C,South,Air,1146,471,5815.74,2.79,On Time
+858,Warehouse C,East,Road,1355,98,2620.12,3.75,On Time
+859,Warehouse B,South,Road,965,65,1759.14,2.96,On Time
+860,Warehouse C,North,Road,201,103,706.21,2.14,On Time
+861,Warehouse D,West,Road,1078,102,2258.98,3.23,On Time
+862,Warehouse A,South,Road,1268,349,3121.84,4.81,On Time
+863,Warehouse B,East,Road,2027,94,4439.5,5.42,Delayed
+864,Warehouse B,West,Road,320,454,942.72,1.71,On Time
+865,Warehouse D,West,Road,1236,254,3202.26,3.61,On Time
+866,Warehouse A,East,Road,509,31,1306.85,2.39,On Time
+867,Warehouse A,South,Road,154,300,244.39,1.6,On Time
+868,Warehouse B,North,Road,1760,494,4849.27,5.34,Delayed
+869,Warehouse C,North,Road,2259,281,5019.84,6.73,Delayed
+870,Warehouse B,South,Rail,2448,315,3622.57,5.84,Delayed
+871,Warehouse A,West,Rail,483,131,936.97,2.66,On Time
+872,Warehouse D,West,Rail,189,137,157.23,2.01,On Time
+873,Warehouse B,West,Rail,1544,122,2420.13,4.83,On Time
+874,Warehouse A,West,Road,136,436,727.63,2.0,On Time
+875,Warehouse B,South,Rail,1761,282,3252.49,5.51,Delayed
+876,Warehouse C,West,Road,2280,345,5092.53,6.19,Delayed
+877,Warehouse B,East,Road,2465,451,5768.96,5.78,Delayed
+878,Warehouse B,West,Rail,178,139,191.68,2.23,On Time
+879,Warehouse A,North,Road,1319,141,3053.62,3.55,On Time
+880,Warehouse A,West,Rail,1651,94,2402.25,5.51,Delayed
+881,Warehouse A,South,Rail,719,432,1085.64,2.51,On Time
+882,Warehouse B,North,Air,198,491,1959.81,0.58,On Time
+883,Warehouse C,South,Air,1034,359,5516.28,1.79,On Time
+884,Warehouse D,South,Road,901,399,2615.24,3.08,On Time
+885,Warehouse D,North,Road,1506,90,3052.26,3.75,On Time
+886,Warehouse A,South,Road,677,496,1630.71,2.77,On Time
+887,Warehouse A,South,Road,1542,482,3598.88,4.51,On Time
+888,Warehouse B,West,Rail,2094,334,2913.98,5.51,Delayed
+889,Warehouse D,East,Rail,933,78,922.95,2.63,On Time
+890,Warehouse A,South,Rail,2391,157,3700.8,5.6,Delayed
+891,Warehouse C,South,Road,1838,457,4377.1,5.82,Delayed
+892,Warehouse C,South,Road,299,25,1084.28,2.1,On Time
+893,Warehouse A,West,Road,997,316,2218.59,3.97,On Time
+894,Warehouse A,East,Road,1024,114,2218.43,3.68,On Time
+895,Warehouse D,North,Air,1375,174,5586.46,2.06,On Time
+896,Warehouse D,West,Road,1033,497,2662.78,3.29,On Time
+897,Warehouse B,West,Road,938,210,2135.47,3.64,On Time
+898,Warehouse D,East,Road,2167,206,4549.34,5.76,Delayed
+899,Warehouse C,East,Rail,924,435,1741.99,3.46,On Time
+900,Warehouse C,West,Rail,1376,194,2363.3,4.69,On Time
+901,Warehouse A,North,Road,520,331,1753.1,1.41,On Time
+902,Warehouse D,West,Road,2037,274,4292.67,5.52,Delayed
+903,Warehouse B,East,Road,140,372,830.41,1.47,On Time
+904,Warehouse C,North,Road,579,109,1520.02,2.73,On Time
+905,Warehouse C,East,Rail,710,351,1603.93,2.87,On Time
+906,Warehouse B,North,Rail,788,329,1266.91,2.75,On Time
+907,Warehouse B,South,Road,921,223,2353.54,3.41,On Time
+908,Warehouse C,East,Road,1736,287,3985.29,4.02,On Time
+909,Warehouse C,East,Air,241,171,1125.0,0.97,On Time
+910,Warehouse B,West,Road,2036,448,4944.04,5.07,Delayed
+911,Warehouse C,East,Rail,2235,166,3332.89,5.45,Delayed
+912,Warehouse A,East,Road,394,431,999.15,2.79,On Time
+913,Warehouse A,South,Road,1058,260,2432.54,3.47,On Time
+914,Warehouse B,East,Road,252,375,1076.46,2.06,On Time
+915,Warehouse D,South,Road,622,106,1251.54,2.61,On Time
+916,Warehouse B,South,Air,241,27,1338.56,0.96,On Time
+917,Warehouse B,South,Road,2102,336,5024.12,5.31,Delayed
+918,Warehouse D,South,Road,1963,458,4517.38,5.61,Delayed
+919,Warehouse D,North,Road,1766,392,3996.94,4.49,On Time
+920,Warehouse D,West,Road,360,106,846.19,1.97,On Time
+921,Warehouse A,North,Road,2153,10,4270.98,6.16,Delayed
+922,Warehouse C,East,Road,492,225,1173.37,1.69,On Time
+923,Warehouse A,North,Rail,1310,141,1047.8,4.03,On Time
+924,Warehouse C,North,Road,919,269,2680.2,3.33,On Time
+925,Warehouse A,East,Road,634,134,1469.1,1.83,On Time
+926,Warehouse C,East,Air,1644,91,6758.92,2.62,On Time
+927,Warehouse A,East,Road,1587,292,3693.29,4.34,On Time
+928,Warehouse D,North,Air,409,180,2065.99,1.61,On Time
+929,Warehouse B,North,Road,1773,68,3540.42,5.12,Delayed
+930,Warehouse A,East,Air,2127,41,8359.09,4.16,On Time
+931,Warehouse C,West,Rail,1852,170,2303.15,4.93,On Time
+932,Warehouse D,West,Rail,2061,293,2839.81,4.91,On Time
+933,Warehouse A,South,Air,2205,115,8828.33,3.5,On Time
+934,Warehouse A,East,Road,893,114,2119.73,3.13,On Time
+935,Warehouse D,South,Air,1675,448,8001.16,3.8,On Time
+936,Warehouse A,West,Road,940,237,2015.05,3.88,On Time
+937,Warehouse B,South,Road,2041,197,3711.59,4.95,On Time
+938,Warehouse A,East,Road,2032,79,4184.78,6.98,Delayed
+939,Warehouse B,East,Road,1009,327,2403.11,3.22,On Time
+940,Warehouse B,East,Road,1518,473,3633.93,4.6,On Time
+941,Warehouse D,North,Road,1511,299,3709.48,4.49,On Time
+942,Warehouse A,South,Road,781,96,1740.66,2.39,On Time
+943,Warehouse D,West,Rail,655,379,1051.91,2.39,On Time
+944,Warehouse A,West,Rail,664,371,999.0,4.25,On Time
+945,Warehouse A,West,Road,2054,481,4763.85,5.6,Delayed
+946,Warehouse C,North,Road,1769,65,3408.9,5.34,Delayed
+947,Warehouse A,North,Road,723,122,1610.9,2.82,On Time
+948,Warehouse D,East,Road,1320,22,2929.54,3.59,On Time
+949,Warehouse B,West,Road,1637,449,3602.55,5.57,Delayed
+950,Warehouse A,North,Road,1661,27,3384.44,5.14,Delayed
+951,Warehouse C,East,Road,946,191,2407.26,3.02,On Time
+952,Warehouse D,West,Air,1512,470,7201.45,1.94,On Time
+953,Warehouse A,South,Road,327,122,1017.4,1.96,On Time
+954,Warehouse D,East,Road,601,238,1487.18,2.82,On Time
+955,Warehouse C,North,Road,1686,180,3684.71,5.05,Delayed
+956,Warehouse C,North,Road,2208,304,4982.2,5.14,Delayed
+957,Warehouse D,East,Road,2482,198,5118.0,6.01,Delayed
+958,Warehouse A,East,Rail,810,435,2066.67,3.61,On Time
+959,Warehouse B,North,Road,1499,474,3853.4,4.56,On Time
+960,Warehouse C,South,Road,454,88,1365.75,1.91,On Time
+961,Warehouse A,West,Air,1408,155,6287.26,3.31,On Time
+962,Warehouse A,South,Air,1282,416,6249.82,2.62,On Time
+963,Warehouse B,East,Rail,71,191,636.85,2.5,On Time
+964,Warehouse C,South,Road,727,295,1943.48,2.36,On Time
+965,Warehouse C,North,Rail,2078,259,2985.76,4.93,On Time
+966,Warehouse A,East,Road,1281,363,3110.2,5.49,Delayed
+967,Warehouse A,West,Road,2105,323,4442.96,6.71,Delayed
+968,Warehouse B,North,Road,1858,205,3498.07,5.08,Delayed
+969,Warehouse B,North,Road,578,332,1440.86,3.32,On Time
+970,Warehouse C,West,Road,2087,80,4312.22,6.08,Delayed
+971,Warehouse D,West,Road,1726,257,4102.98,4.14,On Time
+972,Warehouse C,South,Air,706,155,2997.62,1.32,On Time
+973,Warehouse A,East,Air,215,115,1400.04,1.77,On Time
+974,Warehouse C,West,Rail,898,272,1226.53,3.61,On Time
+975,Warehouse D,West,Road,545,305,1317.62,1.89,On Time
+976,Warehouse B,East,Air,639,79,3115.79,2.07,On Time
+977,Warehouse D,West,Road,478,479,1686.41,1.23,On Time
+978,Warehouse D,West,Rail,212,202,455.39,2.18,On Time
+979,Warehouse D,South,Road,2463,77,5100.32,5.31,Delayed
+980,Warehouse B,North,Rail,1312,314,1849.2,3.62,On Time
+981,Warehouse D,North,Road,121,61,250.79,0.89,On Time
+982,Warehouse D,North,Air,704,379,3764.17,1.56,On Time
+983,Warehouse D,North,Air,318,372,2509.85,0.62,On Time
+984,Warehouse A,West,Road,1826,294,3675.4,4.64,On Time
+985,Warehouse D,East,Road,1318,414,3697.75,3.87,On Time
+986,Warehouse B,East,Air,1065,483,5436.34,2.93,On Time
+987,Warehouse D,South,Road,1133,343,2502.86,3.59,On Time
+988,Warehouse D,South,Air,55,18,100.0,1.56,On Time
+989,Warehouse B,West,Road,1031,260,2520.29,4.17,On Time
+990,Warehouse D,East,Road,456,440,1235.2,1.67,On Time
+991,Warehouse B,East,Road,2003,341,4377.47,5.72,Delayed
+992,Warehouse D,North,Road,2123,307,4644.02,5.2,Delayed
+993,Warehouse B,West,Rail,1035,444,2178.92,4.32,On Time
+994,Warehouse D,West,Road,439,193,1422.11,1.83,On Time
+995,Warehouse D,North,Road,759,188,1639.25,2.12,On Time
+996,Warehouse A,West,Road,1521,207,3299.33,5.33,Delayed
+997,Warehouse A,West,Road,803,137,1412.65,3.36,On Time
+998,Warehouse D,South,Air,2243,29,8534.73,2.76,On Time
+999,Warehouse D,East,Air,1461,481,6739.24,1.97,On Time
+1000,Warehouse C,West,Road,1322,420,3554.77,3.61,On Time
+1001,Warehouse B,South,Rail,575,431,1431.02,2.58,On Time
+1002,Warehouse C,East,Rail,1535,337,2581.86,4.22,On Time
+1003,Warehouse A,North,Road,2110,74,3966.59,6.01,Delayed
+1004,Warehouse A,South,Air,2481,191,10223.59,3.99,On Time
+1005,Warehouse A,South,Road,605,250,1370.54,2.59,On Time
+1006,Warehouse A,East,Road,68,378,661.5,2.48,On Time
+1007,Warehouse D,North,Air,624,33,2521.24,0.5,On Time
+1008,Warehouse A,South,Road,1053,393,2445.01,3.86,On Time
+1009,Warehouse D,West,Rail,1988,440,3310.5,4.79,On Time
+1010,Warehouse D,West,Air,1989,464,9173.24,2.32,On Time
+1011,Warehouse A,West,Road,1685,92,3325.79,5.15,Delayed
+1012,Warehouse A,North,Air,1748,479,8265.57,3.03,On Time
+1013,Warehouse B,South,Road,2219,328,5211.07,6.46,Delayed
+1014,Warehouse C,West,Road,481,194,1610.02,2.7,On Time
+1015,Warehouse A,North,Rail,2141,448,3568.07,6.65,Delayed
+1016,Warehouse B,West,Air,1945,325,8707.82,2.92,On Time
+1017,Warehouse B,East,Road,1993,108,4087.97,6.08,Delayed
+1018,Warehouse C,South,Road,1390,71,3143.93,3.5,On Time
+1019,Warehouse D,South,Rail,2478,295,3496.61,5.56,Delayed
+1020,Warehouse A,North,Rail,194,486,986.06,2.47,On Time
+1021,Warehouse C,North,Rail,2460,31,3403.1,6.19,Delayed
+1022,Warehouse A,South,Road,1123,468,3320.73,4.14,On Time
+1023,Warehouse B,West,Road,1138,221,2754.55,3.23,On Time
+1024,Warehouse B,West,Road,2452,135,5089.53,6.63,Delayed
+1025,Warehouse D,East,Rail,849,422,1551.48,2.92,On Time
+1026,Warehouse B,West,Road,1201,434,3184.4,3.39,On Time
+1027,Warehouse B,North,Road,2495,51,5185.78,6.38,Delayed
+1028,Warehouse C,North,Air,2006,107,8191.91,2.39,On Time
+1029,Warehouse A,West,Road,512,458,1733.96,3.09,On Time
+1030,Warehouse A,North,Air,1824,40,7620.1,3.2,On Time
+1031,Warehouse C,South,Rail,2095,167,2759.16,5.31,Delayed
+1032,Warehouse D,South,Rail,857,121,1502.27,3.07,On Time
+1033,Warehouse A,West,Road,236,411,1218.8,2.9,On Time
+1034,Warehouse B,South,Road,1793,256,4266.66,5.75,Delayed
+1035,Warehouse A,South,Rail,781,131,1045.49,4.28,On Time
+1036,Warehouse B,East,Rail,1985,282,3062.43,5.21,Delayed
+1037,Warehouse D,East,Rail,1263,303,2122.47,3.19,On Time
+1038,Warehouse C,South,Road,1461,407,3717.2,4.21,On Time
+1039,Warehouse A,West,Rail,478,480,1256.48,3.29,On Time
+1040,Warehouse C,East,Rail,1357,482,2071.91,4.59,On Time
+1041,Warehouse A,North,Rail,2334,216,3556.36,6.15,Delayed
+1042,Warehouse B,North,Rail,1267,119,2393.86,3.64,On Time
+1043,Warehouse C,North,Rail,1360,449,2505.94,3.92,On Time
+1044,Warehouse A,West,Rail,820,287,1844.51,3.35,On Time
+1045,Warehouse B,South,Road,807,460,2564.77,3.28,On Time
+1046,Warehouse C,North,Road,185,65,808.1,1.95,On Time
+1047,Warehouse C,West,Road,841,384,2335.49,3.33,On Time
+1048,Warehouse A,East,Road,220,412,1188.46,2.19,On Time
+1049,Warehouse A,South,Road,2256,66,4674.88,5.08,Delayed
+1050,Warehouse A,East,Road,2298,437,5252.59,5.33,Delayed
+1051,Warehouse B,West,Road,1630,491,4182.05,4.59,On Time
+1052,Warehouse A,North,Road,1011,300,2341.75,3.67,On Time
+1053,Warehouse C,North,Rail,925,123,1889.35,4.15,On Time
+1054,Warehouse C,West,Air,2468,390,10615.0,3.68,On Time
+1055,Warehouse A,North,Road,152,394,1097.85,1.42,On Time
+1056,Warehouse A,South,Air,1051,317,5341.17,2.7,On Time
+1057,Warehouse D,West,Road,1198,350,2876.84,3.39,On Time
+1058,Warehouse C,East,Road,1531,486,3512.76,4.16,On Time
+1059,Warehouse B,West,Road,707,207,2013.38,2.01,On Time
+1060,Warehouse D,South,Road,1270,430,3235.85,3.58,On Time
+1061,Warehouse A,South,Rail,472,330,1194.13,3.24,On Time
+1062,Warehouse A,West,Rail,220,188,468.64,2.24,On Time
+1063,Warehouse C,West,Road,2270,394,5563.98,6.21,Delayed
+1064,Warehouse A,North,Road,502,228,816.75,2.93,On Time
+1065,Warehouse B,South,Road,2447,286,5417.04,6.32,Delayed
+1066,Warehouse C,West,Road,2025,446,5054.44,5.36,Delayed
+1067,Warehouse A,West,Road,1707,25,3477.83,5.49,Delayed
+1068,Warehouse C,South,Road,2103,388,4863.59,5.69,Delayed
+1069,Warehouse A,West,Rail,337,70,433.3,2.57,On Time
+1070,Warehouse A,North,Air,1691,63,6926.67,2.98,On Time
+1071,Warehouse A,South,Road,1497,177,2841.54,4.87,On Time
+1072,Warehouse B,North,Air,1963,35,7759.89,2.16,On Time
+1073,Warehouse B,North,Road,657,345,1634.81,2.25,On Time
+1074,Warehouse C,North,Road,506,485,1906.78,2.65,On Time
+1075,Warehouse A,North,Road,1814,74,3596.16,5.83,Delayed
+1076,Warehouse A,South,Rail,1275,109,1758.38,4.87,On Time
+1077,Warehouse B,North,Air,1285,83,5253.02,2.87,On Time
+1078,Warehouse A,North,Rail,1079,201,1524.44,4.12,On Time
+1079,Warehouse B,West,Road,2473,180,5283.26,5.83,Delayed
+1080,Warehouse A,South,Rail,496,282,1070.81,3.06,On Time
+1081,Warehouse C,South,Road,884,386,2553.25,2.07,On Time
+1082,Warehouse A,East,Air,860,196,4093.19,2.81,On Time
+1083,Warehouse A,South,Road,1474,32,3134.19,4.14,On Time
+1084,Warehouse D,South,Road,1461,400,3439.76,3.66,On Time
+1085,Warehouse B,East,Road,1008,437,2573.22,3.95,On Time
+1086,Warehouse A,South,Rail,1525,190,2107.2,3.94,On Time
+1087,Warehouse A,South,Road,858,336,1997.69,2.72,On Time
+1088,Warehouse D,South,Rail,1028,117,1604.77,3.52,On Time
+1089,Warehouse D,South,Road,775,344,1886.15,2.81,On Time
+1090,Warehouse B,East,Rail,1266,171,2310.48,4.11,On Time
+1091,Warehouse D,South,Rail,2247,311,3447.42,5.24,Delayed
+1092,Warehouse C,South,Rail,1953,461,3570.55,5.74,Delayed
+1093,Warehouse D,East,Road,828,215,2121.44,2.97,On Time
+1094,Warehouse C,West,Road,1022,87,1980.19,3.59,On Time
+1095,Warehouse B,North,Road,1588,25,3197.99,4.96,On Time
+1096,Warehouse B,West,Rail,1466,336,1970.04,4.31,On Time
+1097,Warehouse B,East,Road,2173,105,4551.11,6.83,Delayed
+1098,Warehouse B,North,Road,648,156,1358.56,1.54,On Time
+1099,Warehouse B,East,Road,274,11,286.14,2.68,On Time
+1100,Warehouse C,East,Road,1603,19,3615.04,4.96,On Time
+1101,Warehouse C,South,Rail,2210,443,3794.65,5.62,Delayed
+1102,Warehouse B,North,Road,2348,134,5147.76,6.14,Delayed
+1103,Warehouse D,South,Rail,890,90,1531.53,3.09,On Time
+1104,Warehouse A,North,Road,1864,494,4160.28,5.88,Delayed
+1105,Warehouse B,East,Road,763,149,1649.38,2.91,On Time
+1106,Warehouse D,East,Road,1156,335,2729.62,2.95,On Time
+1107,Warehouse A,West,Road,174,159,159.07,2.4,On Time
+1108,Warehouse B,North,Road,1142,297,2590.25,4.48,On Time
+1109,Warehouse B,South,Rail,1329,370,2094.08,3.28,On Time
+1110,Warehouse C,West,Road,1800,349,4155.0,6.08,Delayed
+1111,Warehouse A,West,Rail,79,138,881.7,2.0,On Time
+1112,Warehouse A,West,Road,2378,447,5421.28,5.88,Delayed
+1113,Warehouse D,South,Road,2067,248,4537.63,4.51,On Time
+1114,Warehouse C,West,Rail,2465,67,3455.45,5.89,Delayed
+1115,Warehouse C,South,Road,544,207,1582.93,1.75,On Time
+1116,Warehouse C,West,Road,1659,220,3379.52,4.04,On Time
+1117,Warehouse C,South,Road,767,411,2624.51,2.49,On Time
+1118,Warehouse A,East,Road,1066,399,2699.46,3.8,On Time
+1119,Warehouse A,East,Rail,1387,54,1897.0,4.65,On Time
+1120,Warehouse B,East,Road,655,106,1711.51,3.33,On Time
+1121,Warehouse B,East,Rail,424,288,658.87,3.46,On Time
+1122,Warehouse C,East,Air,2010,32,8299.81,3.65,On Time
+1123,Warehouse C,West,Road,1098,419,3175.79,3.37,On Time
+1124,Warehouse C,West,Air,1407,470,6742.66,1.54,On Time
+1125,Warehouse B,West,Road,165,400,1443.21,0.8,On Time
+1126,Warehouse D,South,Air,2145,344,9601.07,3.49,On Time
+1127,Warehouse D,South,Road,1851,53,3945.67,5.12,Delayed
+1128,Warehouse B,South,Rail,2196,36,3451.87,5.27,Delayed
+1129,Warehouse B,South,Road,1532,291,3908.18,3.74,On Time
+1130,Warehouse B,East,Road,1596,106,3416.46,4.07,On Time
+1131,Warehouse B,East,Rail,1670,472,3009.23,4.86,On Time
+1132,Warehouse B,East,Rail,734,45,1421.69,3.42,On Time
+1133,Warehouse B,North,Road,1521,118,2928.55,4.96,On Time
+1134,Warehouse C,West,Road,1649,64,2961.62,4.37,On Time
+1135,Warehouse C,South,Rail,2355,201,3483.61,5.6,Delayed
+1136,Warehouse C,South,Rail,2218,228,2894.83,6.07,Delayed
+1137,Warehouse C,East,Air,859,194,3842.5,0.79,On Time
+1138,Warehouse B,South,Rail,1027,78,1594.39,3.94,On Time
+1139,Warehouse D,South,Air,2151,326,9350.09,2.82,On Time
+1140,Warehouse A,West,Rail,1404,139,2069.2,4.92,On Time
+1141,Warehouse B,East,Road,833,64,1511.58,3.32,On Time
+1142,Warehouse A,West,Road,290,387,1357.54,1.83,On Time
+1143,Warehouse D,North,Rail,1828,106,2399.33,4.36,On Time
+1144,Warehouse C,North,Rail,1603,345,2063.47,3.42,On Time
+1145,Warehouse D,North,Road,532,96,1156.17,2.44,On Time
+1146,Warehouse B,East,Road,1062,303,2807.25,3.64,On Time
+1147,Warehouse C,South,Air,236,128,1283.96,1.86,On Time
+1148,Warehouse B,East,Road,1931,217,3896.3,5.06,Delayed
+1149,Warehouse C,East,Road,2359,343,5257.99,6.48,Delayed
+1150,Warehouse A,South,Road,1002,422,2746.58,3.07,On Time
+1151,Warehouse A,West,Road,1437,163,3141.08,3.12,On Time
+1152,Warehouse A,North,Road,540,44,1079.85,2.63,On Time
+1153,Warehouse D,West,Road,480,88,1213.51,1.68,On Time
+1154,Warehouse B,North,Road,288,76,255.39,1.45,On Time
+1155,Warehouse D,East,Rail,2401,352,3489.91,5.94,Delayed
+1156,Warehouse A,North,Road,2395,422,5096.7,6.99,Delayed
+1157,Warehouse B,East,Rail,125,43,555.1,2.45,On Time
+1158,Warehouse A,West,Air,1406,106,6067.01,2.67,On Time
+1159,Warehouse D,East,Road,1973,178,4259.28,4.98,On Time
+1160,Warehouse D,West,Rail,1831,178,2378.74,4.29,On Time
+1161,Warehouse D,South,Road,876,160,2178.04,3.03,On Time
+1162,Warehouse A,South,Air,2380,80,10066.64,3.07,On Time
+1163,Warehouse B,South,Road,640,12,1440.87,2.14,On Time
+1164,Warehouse B,East,Rail,2169,323,3350.81,5.14,Delayed
+1165,Warehouse A,South,Rail,1952,41,2931.73,5.67,Delayed
+1166,Warehouse B,North,Road,1960,296,4432.23,5.17,Delayed
+1167,Warehouse A,West,Road,624,91,1616.02,3.53,On Time
+1168,Warehouse B,West,Rail,941,52,1595.32,4.05,On Time
+1169,Warehouse C,North,Rail,2109,400,3297.33,4.94,On Time
+1170,Warehouse C,East,Road,190,114,385.84,2.0,On Time
+1171,Warehouse D,East,Rail,1839,10,2484.64,4.43,On Time
+1172,Warehouse C,West,Road,66,70,370.96,1.67,On Time
+1173,Warehouse C,South,Rail,1136,279,1784.54,4.27,On Time
+1174,Warehouse C,East,Road,302,189,699.87,2.46,On Time
+1175,Warehouse A,East,Air,514,233,2638.26,1.87,On Time
+1176,Warehouse C,North,Road,425,15,1149.36,2.95,On Time
+1177,Warehouse C,North,Road,1877,112,3955.78,5.27,Delayed
+1178,Warehouse D,South,Road,569,19,1097.45,2.21,On Time
+1179,Warehouse C,East,Road,1910,80,4020.11,4.97,On Time
+1180,Warehouse C,East,Road,139,99,447.51,1.26,On Time
+1181,Warehouse B,North,Road,769,235,1407.09,3.15,On Time
+1182,Warehouse D,East,Rail,679,167,1291.79,2.89,On Time
+1183,Warehouse D,West,Road,1934,237,4325.36,5.0,On Time
+1184,Warehouse D,North,Road,125,414,875.04,1.49,On Time
+1185,Warehouse D,South,Road,975,135,2418.09,3.08,On Time
+1186,Warehouse D,North,Road,2497,453,5976.75,7.0,Delayed
+1187,Warehouse D,East,Road,1855,218,4236.69,4.45,On Time
+1188,Warehouse A,South,Road,1019,106,1984.42,3.85,On Time
+1189,Warehouse C,North,Road,1144,83,2208.57,3.47,On Time
+1190,Warehouse D,West,Road,2078,124,4621.33,3.93,On Time
+1191,Warehouse C,West,Road,1454,200,2738.69,4.11,On Time
+1192,Warehouse C,North,Road,244,179,719.29,1.32,On Time
+1193,Warehouse A,West,Road,277,316,1137.96,2.12,On Time
+1194,Warehouse D,West,Road,1509,457,3265.9,4.0,On Time
+1195,Warehouse B,West,Air,510,213,2631.09,1.76,On Time
+1196,Warehouse A,South,Road,667,65,1670.11,2.67,On Time
+1197,Warehouse B,West,Rail,113,217,100.0,2.17,On Time
+1198,Warehouse C,West,Road,2262,50,5013.54,6.17,Delayed
+1199,Warehouse C,West,Rail,2124,41,2762.14,4.96,On Time
+1200,Warehouse A,South,Rail,334,24,635.28,1.99,On Time
+1201,Warehouse A,North,Road,1733,71,3551.6,5.14,Delayed
+1202,Warehouse B,East,Air,2378,164,9939.38,4.18,On Time
+1203,Warehouse D,West,Road,887,293,1892.63,3.12,On Time
+1204,Warehouse B,North,Road,880,218,2402.12,3.25,On Time
+1205,Warehouse A,West,Rail,1237,329,2142.27,4.93,On Time
+1206,Warehouse B,South,Rail,273,196,983.41,3.16,On Time
+1207,Warehouse A,North,Road,833,451,2028.15,3.1,On Time
+1208,Warehouse B,South,Road,999,139,2161.19,3.52,On Time
+1209,Warehouse A,West,Road,94,136,444.38,1.93,On Time
+1210,Warehouse A,West,Road,1860,301,4186.6,5.28,Delayed
+1211,Warehouse A,South,Rail,520,123,1017.7,3.77,On Time
+1212,Warehouse D,East,Road,2131,208,4525.52,5.19,Delayed
+1213,Warehouse B,South,Road,879,22,2321.51,2.91,On Time
+1214,Warehouse B,West,Road,1959,280,4347.96,4.02,On Time
+1215,Warehouse B,South,Road,2318,98,4061.96,5.64,Delayed
+1216,Warehouse A,East,Road,1941,224,4239.05,4.82,On Time
+1217,Warehouse B,South,Rail,741,453,1805.77,3.32,On Time
+1218,Warehouse B,East,Air,1440,287,6246.67,1.97,On Time
+1219,Warehouse A,East,Rail,981,456,1582.71,4.21,On Time
+1220,Warehouse C,South,Road,890,483,2294.4,3.63,On Time
+1221,Warehouse A,South,Air,1988,490,8907.88,3.39,On Time
+1222,Warehouse B,North,Rail,1623,212,2364.35,4.2,On Time
+1223,Warehouse A,West,Rail,2336,83,3580.72,6.14,Delayed
+1224,Warehouse C,East,Road,197,34,826.58,2.64,On Time
+1225,Warehouse A,North,Road,1082,110,1722.94,4.56,On Time
+1226,Warehouse B,South,Road,1361,185,2904.89,3.42,On Time
+1227,Warehouse C,West,Road,437,436,1603.67,1.45,On Time
+1228,Warehouse D,North,Road,1923,126,4085.67,4.0,On Time
+1229,Warehouse B,East,Road,965,175,2667.48,2.76,On Time
+1230,Warehouse C,North,Road,1928,50,3428.33,5.28,Delayed
+1231,Warehouse C,East,Rail,327,438,248.53,2.32,On Time
+1232,Warehouse D,South,Road,2027,353,5099.05,4.63,On Time
+1233,Warehouse A,West,Road,1909,433,4655.86,5.94,Delayed
+1234,Warehouse A,West,Air,1875,375,8294.66,3.55,On Time
+1235,Warehouse B,West,Air,1883,129,7897.4,2.24,On Time
+1236,Warehouse D,South,Rail,667,106,1100.6,3.32,On Time
+1237,Warehouse A,East,Air,1680,154,6956.12,3.32,On Time
+1238,Warehouse D,South,Road,2232,225,4836.94,5.73,Delayed
+1239,Warehouse A,West,Air,629,238,3199.7,1.61,On Time
+1240,Warehouse C,South,Road,1220,322,3426.88,3.65,On Time
+1241,Warehouse A,South,Road,539,139,1527.36,1.69,On Time
+1242,Warehouse D,South,Road,1232,361,3440.33,3.9,On Time
+1243,Warehouse C,East,Road,433,386,1109.11,1.67,On Time
+1244,Warehouse C,North,Road,212,327,827.7,1.29,On Time
+1245,Warehouse C,North,Rail,1926,481,3237.96,4.62,On Time
+1246,Warehouse D,South,Rail,1262,146,1432.52,4.64,On Time
+1247,Warehouse B,North,Road,1412,333,3618.96,3.89,On Time
+1248,Warehouse B,North,Road,1680,346,4039.55,5.23,Delayed
+1249,Warehouse B,South,Rail,1254,282,1945.81,4.12,On Time
+1250,Warehouse D,South,Rail,337,126,551.97,1.9,On Time
+1251,Warehouse C,West,Road,1907,315,4599.97,4.61,On Time
+1252,Warehouse B,North,Rail,236,377,508.54,2.25,On Time
+1253,Warehouse D,East,Road,1957,103,4392.05,4.88,On Time
+1254,Warehouse B,South,Road,1211,177,2624.49,4.12,On Time
+1255,Warehouse A,West,Air,179,451,2032.5,1.16,On Time
+1256,Warehouse B,East,Road,2291,212,4921.69,5.73,Delayed
+1257,Warehouse B,North,Road,2413,350,5909.3,5.79,Delayed
+1258,Warehouse C,West,Air,1937,158,7921.15,2.46,On Time
+1259,Warehouse D,South,Rail,193,411,537.88,1.46,On Time
+1260,Warehouse C,East,Road,65,192,100.0,1.92,On Time
+1261,Warehouse C,South,Road,294,422,946.81,1.62,On Time
+1262,Warehouse C,North,Road,976,161,2371.78,3.03,On Time
+1263,Warehouse C,East,Rail,2226,83,3599.44,5.19,Delayed
+1264,Warehouse C,North,Road,956,374,2679.62,3.05,On Time
+1265,Warehouse B,North,Road,936,410,2485.65,3.46,On Time
+1266,Warehouse C,West,Air,390,283,2044.1,1.09,On Time
+1267,Warehouse C,South,Road,2101,51,4503.1,5.59,Delayed
+1268,Warehouse D,East,Road,1483,221,3060.35,4.68,On Time
+1269,Warehouse A,North,Road,355,110,537.76,1.9,On Time
+1270,Warehouse B,North,Rail,957,54,1316.68,3.45,On Time
+1271,Warehouse B,East,Road,1421,91,2470.01,4.56,On Time
+1272,Warehouse B,North,Road,370,26,433.65,2.89,On Time
+1273,Warehouse C,West,Rail,608,82,1404.7,2.41,On Time
+1274,Warehouse C,West,Road,1254,23,2150.8,2.96,On Time
+1275,Warehouse C,West,Road,1459,442,3283.96,4.22,On Time
+1276,Warehouse D,West,Road,1691,166,3648.96,4.33,On Time
+1277,Warehouse A,North,Road,1181,232,2740.98,4.31,On Time
+1278,Warehouse C,East,Road,867,141,1886.84,3.31,On Time
+1279,Warehouse A,East,Road,1244,347,2507.66,4.07,On Time
+1280,Warehouse D,East,Road,61,413,953.62,1.65,On Time
+1281,Warehouse B,East,Road,244,385,954.74,1.55,On Time
+1282,Warehouse C,South,Rail,2279,385,3880.71,5.71,Delayed
+1283,Warehouse A,East,Air,705,56,2798.8,1.38,On Time
+1284,Warehouse A,South,Rail,1971,116,3121.02,5.41,Delayed
+1285,Warehouse C,South,Air,2127,117,9124.52,2.53,On Time
+1286,Warehouse B,West,Road,1669,274,3632.26,4.18,On Time
+1287,Warehouse B,South,Air,1169,214,5431.11,3.15,On Time
+1288,Warehouse B,North,Road,827,88,1453.86,2.14,On Time
+1289,Warehouse D,South,Air,493,164,2447.92,1.04,On Time
+1290,Warehouse A,West,Air,347,280,2393.56,2.0,On Time
+1291,Warehouse A,South,Rail,857,485,1814.42,4.83,On Time
+1292,Warehouse A,North,Air,1810,494,9076.56,3.3,On Time
+1293,Warehouse D,North,Road,894,256,2315.59,2.91,On Time
+1294,Warehouse A,North,Road,1065,28,2080.68,3.75,On Time
+1295,Warehouse D,West,Road,1434,355,4110.72,4.4,On Time
+1296,Warehouse B,West,Road,1447,445,3969.93,4.51,On Time
+1297,Warehouse C,East,Road,603,35,857.77,2.22,On Time
+1298,Warehouse A,West,Rail,2400,226,3389.96,6.65,Delayed
+1299,Warehouse A,North,Air,470,163,2027.96,1.49,On Time
+1300,Warehouse B,North,Road,1319,163,3043.91,3.24,On Time
+1301,Warehouse C,West,Rail,1310,183,2159.79,3.32,On Time
+1302,Warehouse D,South,Air,234,101,1329.36,0.76,On Time
+1303,Warehouse C,West,Air,517,442,2765.52,1.53,On Time
+1304,Warehouse B,West,Air,2460,347,10547.98,4.21,On Time
+1305,Warehouse B,North,Road,1356,489,3408.18,4.43,On Time
+1306,Warehouse C,East,Air,1626,190,6523.52,2.75,On Time
+1307,Warehouse D,North,Rail,385,140,461.04,2.9,On Time
+1308,Warehouse D,East,Road,2259,459,5545.61,5.52,Delayed
+1309,Warehouse A,North,Road,1547,490,3440.48,4.05,On Time
+1310,Warehouse D,West,Rail,2109,307,3623.42,4.29,On Time
+1311,Warehouse C,North,Road,1497,284,3692.79,4.93,On Time
+1312,Warehouse B,North,Rail,637,282,1101.12,2.06,On Time
+1313,Warehouse A,North,Rail,1931,426,2967.18,5.27,Delayed
+1314,Warehouse A,West,Road,250,85,835.46,3.59,On Time
+1315,Warehouse B,West,Road,571,186,1224.06,2.77,On Time
+1316,Warehouse D,West,Rail,1937,193,2720.3,4.68,On Time
+1317,Warehouse B,West,Road,1761,328,4008.03,4.08,On Time
+1318,Warehouse D,East,Road,837,140,1351.44,3.48,On Time
+1319,Warehouse B,East,Road,109,372,413.51,2.22,On Time
+1320,Warehouse C,South,Road,627,58,1262.08,2.9,On Time
+1321,Warehouse D,West,Air,370,64,1758.92,1.01,On Time
+1322,Warehouse C,East,Road,1508,163,3060.11,4.6,On Time
+1323,Warehouse A,North,Rail,2087,364,3236.4,5.54,Delayed
+1324,Warehouse B,West,Road,972,209,1854.14,2.86,On Time
+1325,Warehouse A,South,Road,1459,317,3626.62,5.0,On Time
+1326,Warehouse A,South,Rail,1744,365,2861.62,5.06,Delayed
+1327,Warehouse A,South,Rail,618,382,1324.34,3.61,On Time
+1328,Warehouse A,North,Road,1151,127,2614.56,3.84,On Time
+1329,Warehouse B,East,Road,576,272,1579.53,2.78,On Time
+1330,Warehouse A,North,Road,2222,55,4405.56,6.04,Delayed
+1331,Warehouse B,West,Road,920,311,2588.91,3.19,On Time
+1332,Warehouse B,South,Rail,329,365,864.82,2.72,On Time
+1333,Warehouse C,North,Road,1942,409,4456.07,6.66,Delayed
+1334,Warehouse D,North,Road,1801,417,4225.34,5.0,On Time
+1335,Warehouse D,East,Road,723,198,1735.51,3.74,On Time
+1336,Warehouse B,East,Air,1201,319,5557.56,2.33,On Time
+1337,Warehouse C,South,Air,2411,327,10573.03,3.42,On Time
+1338,Warehouse B,North,Road,381,138,735.03,1.62,On Time
+1339,Warehouse B,North,Rail,1223,58,1554.5,4.88,On Time
+1340,Warehouse B,East,Road,2089,34,4368.82,5.13,Delayed
+1341,Warehouse C,North,Road,1527,275,3430.19,5.26,Delayed
+1342,Warehouse D,North,Rail,85,127,488.85,1.42,On Time
+1343,Warehouse C,North,Air,1758,473,8316.72,3.3,On Time
+1344,Warehouse A,East,Air,1493,153,6216.34,2.06,On Time
+1345,Warehouse C,South,Road,2303,451,5426.27,5.69,Delayed
+1346,Warehouse C,West,Road,1429,209,3470.8,4.17,On Time
+1347,Warehouse C,South,Rail,489,166,962.34,2.55,On Time
+1348,Warehouse C,West,Road,1169,496,3248.4,3.55,On Time
+1349,Warehouse D,North,Road,213,357,918.56,1.34,On Time
+1350,Warehouse A,South,Road,197,143,856.76,2.4,On Time
+1351,Warehouse D,West,Rail,2391,409,3611.23,4.44,On Time
+1352,Warehouse D,East,Road,244,157,808.14,1.21,On Time
+1353,Warehouse C,East,Road,712,345,2583.88,3.35,On Time
+1354,Warehouse B,South,Air,529,80,2450.72,1.87,On Time
+1355,Warehouse B,South,Road,172,242,601.82,2.38,On Time
+1356,Warehouse D,North,Road,1473,343,3354.68,4.33,On Time
+1357,Warehouse D,South,Road,1014,308,2472.16,2.49,On Time
+1358,Warehouse C,North,Road,1828,163,4113.31,5.29,Delayed
+1359,Warehouse D,North,Road,1535,99,3254.94,4.12,On Time
+1360,Warehouse C,East,Road,2064,343,4480.37,6.56,Delayed
+1361,Warehouse B,East,Air,759,208,3393.43,2.24,On Time
+1362,Warehouse B,West,Road,2493,170,5279.01,6.65,Delayed
+1363,Warehouse A,East,Air,961,35,3942.1,2.6,On Time
+1364,Warehouse B,East,Road,1410,130,3128.74,4.45,On Time
+1365,Warehouse D,South,Road,2414,310,5522.37,6.05,Delayed
+1366,Warehouse B,East,Road,1784,221,4581.34,4.83,On Time
+1367,Warehouse C,West,Road,1873,72,3488.49,5.31,Delayed
+1368,Warehouse B,South,Rail,1629,460,2912.32,5.18,Delayed
+1369,Warehouse A,West,Road,730,445,2152.08,3.59,On Time
+1370,Warehouse B,East,Road,1383,77,2420.36,4.64,On Time
+1371,Warehouse C,West,Air,605,262,3387.38,2.33,On Time
+1372,Warehouse C,South,Air,659,419,3788.79,2.19,On Time
+1373,Warehouse D,North,Air,2206,468,10193.95,3.37,On Time
+1374,Warehouse B,West,Road,421,11,433.65,1.67,On Time
+1375,Warehouse C,West,Rail,665,407,1282.9,2.55,On Time
+1376,Warehouse A,South,Road,1964,117,3833.7,5.4,Delayed
+1377,Warehouse D,South,Road,2303,295,5589.28,5.63,Delayed
+1378,Warehouse A,West,Road,896,58,2165.14,4.09,On Time
+1379,Warehouse B,East,Road,92,149,237.26,0.5,On Time
+1380,Warehouse B,West,Road,914,227,1784.34,2.71,On Time
+1381,Warehouse B,South,Road,1318,53,2764.01,3.94,On Time
+1382,Warehouse D,North,Air,1428,426,7050.11,1.69,On Time
+1383,Warehouse C,North,Road,834,278,1651.24,2.57,On Time
+1384,Warehouse D,East,Road,525,87,947.56,1.8,On Time
+1385,Warehouse A,West,Road,132,225,325.1,1.39,On Time
+1386,Warehouse D,North,Air,1183,391,5926.24,1.53,On Time
+1387,Warehouse A,West,Road,2287,107,4642.04,6.86,Delayed
+1388,Warehouse D,South,Road,849,245,1983.52,3.01,On Time
+1389,Warehouse C,North,Rail,985,291,1713.66,4.0,On Time
+1390,Warehouse A,East,Rail,2348,158,3225.63,6.0,Delayed
+1391,Warehouse B,South,Road,2388,421,5046.58,6.68,Delayed
+1392,Warehouse B,East,Rail,1718,313,3060.62,5.27,Delayed
+1393,Warehouse D,South,Rail,375,493,1383.62,2.68,On Time
+1394,Warehouse B,North,Rail,1584,433,2695.5,4.31,On Time
+1395,Warehouse A,East,Road,2035,75,4245.54,5.45,Delayed
+1396,Warehouse B,East,Air,2014,243,8978.75,3.77,On Time
+1397,Warehouse C,South,Road,886,466,2510.16,2.81,On Time
+1398,Warehouse C,East,Road,557,96,1153.23,1.77,On Time
+1399,Warehouse D,South,Road,2169,88,4479.83,5.07,Delayed
+1400,Warehouse A,South,Road,1320,214,3309.29,5.02,Delayed
+1401,Warehouse C,South,Road,690,288,1825.33,2.41,On Time
+1402,Warehouse C,South,Rail,1928,346,2877.85,5.23,Delayed
+1403,Warehouse A,North,Road,657,263,1745.25,2.61,On Time
+1404,Warehouse B,South,Road,2008,313,4649.56,5.8,Delayed
+1405,Warehouse B,West,Road,615,389,1947.56,2.9,On Time
+1406,Warehouse D,East,Road,1417,139,3180.71,3.09,On Time
+1407,Warehouse B,West,Air,2151,93,8629.83,3.52,On Time
+1408,Warehouse A,North,Road,1803,285,4226.03,4.36,On Time
+1409,Warehouse C,West,Road,1631,196,3563.12,4.28,On Time
+1410,Warehouse B,East,Road,2036,55,3976.55,5.47,Delayed
+1411,Warehouse D,West,Road,2290,396,5364.54,6.5,Delayed
+1412,Warehouse B,North,Road,2155,192,4484.59,5.87,Delayed
+1413,Warehouse A,South,Rail,178,277,132.63,2.29,On Time
+1414,Warehouse D,West,Air,1922,305,8200.35,2.58,On Time
+1415,Warehouse B,North,Road,755,331,1961.09,3.37,On Time
+1416,Warehouse D,North,Rail,901,109,1514.98,2.81,On Time
+1417,Warehouse A,East,Rail,57,87,100.0,3.04,On Time
+1418,Warehouse C,East,Rail,2126,281,3197.23,5.11,Delayed
+1419,Warehouse A,West,Road,1185,348,2587.85,3.51,On Time
+1420,Warehouse A,South,Road,2228,171,4958.01,5.81,Delayed
+1421,Warehouse A,North,Road,2285,53,5078.83,5.36,Delayed
+1422,Warehouse A,West,Rail,1748,247,3096.52,4.0,On Time
+1423,Warehouse C,North,Rail,1548,143,2551.44,4.44,On Time
+1424,Warehouse C,North,Road,2309,470,5538.63,5.88,Delayed
+1425,Warehouse D,South,Road,1694,201,3171.53,4.52,On Time
+1426,Warehouse B,South,Air,325,365,2256.79,1.32,On Time
+1427,Warehouse C,West,Rail,1752,287,2615.78,5.96,Delayed
+1428,Warehouse C,South,Air,1845,27,7667.62,3.03,On Time
+1429,Warehouse B,South,Rail,292,21,100.0,1.96,On Time
+1430,Warehouse C,West,Road,220,189,771.74,1.18,On Time
+1431,Warehouse A,South,Road,702,132,1548.39,3.0,On Time
+1432,Warehouse A,East,Rail,1982,255,3309.41,5.23,Delayed
+1433,Warehouse B,North,Road,2285,231,5303.5,5.36,Delayed
+1434,Warehouse D,North,Road,1159,382,2658.79,3.29,On Time
+1435,Warehouse D,North,Rail,1549,60,2007.67,4.16,On Time
+1436,Warehouse B,North,Road,2149,497,5101.12,6.5,Delayed
+1437,Warehouse B,West,Rail,2208,80,3604.64,5.14,Delayed
+1438,Warehouse A,North,Road,2022,489,4792.54,5.44,Delayed
+1439,Warehouse D,North,Air,1116,57,4286.71,2.64,On Time
+1440,Warehouse C,North,Road,2308,28,4506.53,6.08,Delayed
+1441,Warehouse A,North,Road,2085,271,4627.17,5.31,Delayed
+1442,Warehouse B,East,Rail,907,93,1422.85,3.24,On Time
+1443,Warehouse D,North,Road,1099,164,2267.98,2.59,On Time
+1444,Warehouse C,East,Rail,348,62,392.75,2.67,On Time
+1445,Warehouse C,West,Rail,973,116,1232.81,4.11,On Time
+1446,Warehouse A,South,Road,186,366,1206.29,2.79,On Time
+1447,Warehouse D,North,Road,1093,313,2446.81,2.44,On Time
+1448,Warehouse D,South,Road,260,144,619.8,1.95,On Time
+1449,Warehouse B,South,Road,1624,452,3802.69,4.73,On Time
+1450,Warehouse D,West,Air,829,78,3109.51,1.39,On Time
+1451,Warehouse D,South,Rail,1280,20,1596.15,3.56,On Time
+1452,Warehouse A,East,Rail,1852,152,3051.83,4.29,On Time
+1453,Warehouse D,South,Rail,1115,201,1459.68,3.83,On Time
+1454,Warehouse C,South,Road,460,396,1273.09,1.56,On Time
+1455,Warehouse A,South,Air,476,387,2538.36,1.35,On Time
+1456,Warehouse A,North,Rail,1521,78,2184.75,4.95,On Time
+1457,Warehouse B,North,Rail,991,32,1890.77,2.82,On Time
+1458,Warehouse D,East,Air,1957,190,8269.83,2.11,On Time
+1459,Warehouse B,East,Road,791,302,2051.69,3.59,On Time
+1460,Warehouse C,North,Rail,1442,18,1837.94,4.38,On Time
+1461,Warehouse A,East,Road,1293,280,2990.6,3.85,On Time
+1462,Warehouse A,North,Road,1650,396,4201.26,4.96,On Time
+1463,Warehouse A,West,Road,1305,102,2798.73,4.54,On Time
+1464,Warehouse C,South,Air,377,463,3198.44,1.88,On Time
+1465,Warehouse C,South,Air,1516,26,6443.87,2.03,On Time
+1466,Warehouse B,East,Rail,2149,163,3150.02,4.99,On Time
+1467,Warehouse B,North,Rail,2016,414,3209.95,5.61,Delayed
+1468,Warehouse B,North,Road,425,337,1763.23,2.57,On Time
+1469,Warehouse D,East,Air,312,158,1677.33,0.5,On Time
+1470,Warehouse A,North,Road,316,386,1563.23,1.74,On Time
+1471,Warehouse A,West,Road,2456,276,5826.73,6.42,Delayed
+1472,Warehouse B,South,Road,1994,431,4583.45,5.4,Delayed
+1473,Warehouse A,East,Rail,1943,337,3145.19,5.42,Delayed
+1474,Warehouse B,East,Rail,1951,115,3091.4,4.52,On Time
+1475,Warehouse D,North,Road,1702,481,4317.38,4.42,On Time
+1476,Warehouse D,East,Road,1494,390,3763.12,3.63,On Time
+1477,Warehouse C,West,Rail,95,44,100.0,1.66,On Time
+1478,Warehouse D,North,Road,649,128,1277.9,2.29,On Time
+1479,Warehouse B,North,Rail,769,23,975.78,3.33,On Time
+1480,Warehouse D,North,Air,1962,23,8209.11,3.18,On Time
+1481,Warehouse C,North,Road,1342,275,2787.66,3.55,On Time
+1482,Warehouse A,West,Road,650,149,1904.31,3.02,On Time
+1483,Warehouse B,North,Rail,430,303,1099.96,2.08,On Time
+1484,Warehouse A,East,Rail,167,373,895.36,2.52,On Time
+1485,Warehouse C,West,Road,2213,128,4385.62,5.96,Delayed
+1486,Warehouse C,South,Air,309,247,1871.58,1.52,On Time
+1487,Warehouse C,South,Road,1148,43,2435.24,3.87,On Time
+1488,Warehouse A,East,Road,1553,178,3436.74,5.11,Delayed
+1489,Warehouse A,East,Rail,2402,19,3455.71,5.87,Delayed
+1490,Warehouse A,West,Air,2104,131,8674.37,3.79,On Time
+1491,Warehouse A,South,Road,415,410,1478.8,3.36,On Time
+1492,Warehouse C,South,Rail,1707,154,2802.19,4.49,On Time
+1493,Warehouse C,South,Road,1511,460,3420.37,5.01,Delayed
+1494,Warehouse B,South,Road,2074,455,5217.26,5.99,Delayed
+1495,Warehouse B,South,Road,840,232,2273.47,2.95,On Time
+1496,Warehouse A,North,Air,796,380,3892.7,1.99,On Time
+1497,Warehouse D,East,Road,2464,266,5422.96,5.99,Delayed
+1498,Warehouse D,North,Road,362,277,1364.87,2.13,On Time
+1499,Warehouse C,South,Road,587,368,1417.18,2.68,On Time
+1500,Warehouse C,West,Air,970,13,3922.99,1.74,On Time
